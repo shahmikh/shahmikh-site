@@ -27,6 +27,7 @@
 
 - 2026-11-05: manual run for the missed Thursday slot. Topic 11 (Network+ vs Security+ vs CCNA) not published: comptia.org and cisco.com pages were not on this session's fetch allowlist, so exam facts could not be verified. Retry from the scheduled task (Mon 9 Nov).
 - 2026-11-10: IB CS internal assessment (topic 2) still not publishable. ibo.org 2027 subject guide and curriculum-updates page returned client errors; the two IB subject briefs that did load disagree (2027 brief: 35 hours; 2022 brief for first assessment 2025: 45 hours incl. collaborative project) and neither lists criteria or marks. Retry later; stays in backlog.
+- 2026-11-23: scheduled run, no post published. Topic 10 (Python loops and conditionals) needs docs.python.org; WebFetch on docs.python.org returned PROVENANCE_REQUIRED (permission prompt not answered, unattended), so no source could be verified. Topics 6 and 9 need comptia.org/bls.gov/College Board pages, same fetch limits. Topic 9 also needs a check: the AP CSP Explore task may no longer exist. Retry when fetches are approved.
 
 ## Backlog (use in order, verify every fact before writing)
 2. IB Computer Science internal assessment: how to choose a topic and what the criteria reward
