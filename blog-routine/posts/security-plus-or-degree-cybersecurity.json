@@ -1,0 +1,103 @@
+{
+  "slug": "security-plus-or-degree-cybersecurity",
+  "title": "Security+ or a Degree for a First Cybersecurity Job?",
+  "h1": "Security+ or a Degree: Which Helps More With a First Cybersecurity Job?",
+  "description": "Security+ or a degree for your first cybersecurity job? What US labour data and CompTIA say, a table by situation, and a job advert test you can run.",
+  "eyebrow": "Cybersecurity careers",
+  "read_min": 6,
+  "card_summary": "What US labour data and CompTIA actually say, which to put first in your situation, and a 20-advert test for your own job market.",
+  "lead": "A degree is the more common route, and Security+ does not replace it on its own. If you already have IT experience or a related degree, Security+ is a sensible next step; if you have neither, plan for an IT job or structured study first and treat the certificate as one piece of that.",
+  "takeaways": [
+    "In the US, information security analysts typically have a bachelor's degree, but some enter with a high school diploma plus training and certifications.",
+    "The US Bureau of Labor Statistics also says analysts often need experience in a related IT job, which neither a degree nor one exam gives you automatically.",
+    "CompTIA recommends about two years as a security administrator before the new Security+ exam, SY0-801, which launched on November 17, 2026.",
+    "The older SY0-701 exam retires in English on June 11, 2027.",
+    "Check 20 job adverts in your own city before you spend money, because US figures may not match your market."
+  ],
+  "sections": [
+    {
+      "id": "which-matters",
+      "h2": "Which matters more, Security+ or a degree?",
+      "html": "<p>For the job title information security analyst, a degree is the usual entry route, though not the only one. The <a href=\"https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm\" rel=\"noopener\">US Bureau of Labor Statistics (BLS) page on information security analysts</a> says they typically need a bachelor's degree in computer and information technology or a related field such as engineering or math. It also says some workers enter with a high school diploma plus relevant industry training and certifications.</p>\n<p>On certificates, the same page says many employers prefer candidates who have an information security certification. It does not single out Security+, and a preference is different from a promise of a job.</p>\n<p>So \"which one\" is often the wrong question. They answer different doubts an employer has. A degree suggests you can stick with several years of structured study. A certificate shows you passed a defined exam on a defined set of topics. Neither one by itself shows that you have fixed a real problem on a live network.</p>"
+    },
+    {
+      "id": "experience",
+      "h2": "Why does experience keep coming up?",
+      "html": "<p>Because security is often a second job in IT rather than a first one. BLS says analysts <a href=\"https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm\" rel=\"noopener\">often need experience in a related occupation</a>, and gives an IT department role such as network and computer systems administrator as a common example.</p>\n<p>CompTIA points the same way. The <a href=\"https://www.comptia.org/en/certifications/security/v8/\" rel=\"noopener\">official page for Security+ V8 (SY0-801)</a> recommends about two years of hands-on experience as a security administrator. That is a recommendation, so you can sit the exam without it, but it tells you who the exam writers had in mind.</p>\n<p>One common stepping stone is IT support. According to the <a href=\"https://www.bls.gov/ooh/computer-and-information-technology/computer-support-specialists.htm\" rel=\"noopener\">BLS page on computer support specialists</a>, entry requirements vary: user support roles often ask for some college courses, network support roles typically ask for an associate's degree, and either may be open to people with a high school diploma plus relevant IT certifications. Be realistic about this route too. BLS projects overall support employment to fall 3 percent from 2025 to 2035, while still expecting about 48,700 openings a year from people leaving those jobs.</p>"
+    },
+    {
+      "id": "your-situation",
+      "h2": "What should you do first in your situation?",
+      "html": "<p>Start from what you already have, then add the piece that is missing. This is my recommendation as someone who teaches Security+ and CCNA, not a rule from BLS or CompTIA.</p>\n<div class=\"table-wrap\"><table class=\"post-table\">\n<thead><tr><th>Where you are now</th><th>Put first</th><th>Reason</th></tr></thead>\n<tbody>\n<tr><td>Finishing school, able to attend university</td><td>A computing or related degree, with labs and internships</td><td>It keeps the most doors open. Add Security+ once you have covered networking.</td></tr>\n<tr><td>Studying for a related degree now</td><td>Practical work, then Security+</td><td>You already have the first credential. Hands-on evidence is the gap.</td></tr>\n<tr><td>Working in IT support or networking</td><td>Security+</td><td>You have experience, and the certificate points it toward security.</td></tr>\n<tr><td>Changing career with no IT background</td><td>Networking basics, then an IT job</td><td>Security topics make little sense until you know what is being protected.</td></tr>\n<tr><td>Degree in an unrelated subject</td><td>Networking basics, a home lab, then Security+</td><td>Another full degree is a large cost to take on before you know you like the work.</td></tr>\n</tbody>\n</table></div>\n<p>If networking is your weak point, <a href=\"blog-network-plus-vs-security-plus-vs-ccna.html\">Network+, Security+ and CCNA compared</a> explains which to take first.</p>"
+    },
+    {
+      "id": "job-adverts",
+      "h2": "How can you check what employers near you want?",
+      "html": "<p>Read 20 current adverts for the entry-level jobs you would apply for, and count what they ask for. It takes an evening, and it beats general advice, including mine. The figures in this article are from the United States, so this matters even more if you work elsewhere.</p>\n<ol>\n<li>Pick two job titles you could realistically get now or next year, such as IT support technician and junior security analyst.</li>\n<li>Collect 20 adverts from your city or from remote roles open to your country.</li>\n<li>Mark each one: degree required, degree preferred, or not mentioned.</li>\n<li>Mark each certificate named, and write down the years of experience asked for.</li>\n<li>Highlight the practical skills that repeat. Those become your lab list.</li>\n</ol>\n<p>Here is a made-up example to show how to read the result. These are not real market numbers.</p>\n<div class=\"table-wrap\"><table class=\"post-table\">\n<thead><tr><th>Example tally out of 20 adverts</th><th>What it would suggest</th></tr></thead>\n<tbody>\n<tr><td>14 require a degree</td><td>Without one, expect a much smaller pool. Look at part-time or distance degrees.</td></tr>\n<tr><td>4 require a degree, 11 name a certificate</td><td>A certificate plus visible practice is a reasonable first move.</td></tr>\n<tr><td>16 ask for 2 or more years of experience</td><td>Apply for the job one step before this one.</td></tr>\n</tbody>\n</table></div>"
+    },
+    {
+      "id": "which-version",
+      "h2": "Which Security+ exam should you take now?",
+      "html": "<p>If you are starting from zero, study for SY0-801. If you are well into SY0-701 material, finishing it can still make sense. CompTIA lists <a href=\"https://www.comptia.org/en/certifications/security/v8/\" rel=\"noopener\">SY0-801 as launched on November 17, 2026</a>, and its <a href=\"https://www.comptia.org/en-us/certifications/security/v7/\" rel=\"noopener\">page for the retiring SY0-701 exam</a> gives June 11, 2027 as the English retirement date, with August 13, 2027 for Japanese, Portuguese, Spanish and Thai.</p>\n<p>Both pages list up to 90 questions, 90 minutes and a passing score of 750 on a scale of 100 to 900. The domain weights differ, so check that your book, course and practice tests match the exam code you book.</p>\n<p>The certificate also has a clock on it. CompTIA's <a href=\"https://www.comptia.org/en-us/resources/test-policies/continuing-education-policies/certification-renewal-policy/\" rel=\"noopener\">renewal policy</a> says Security+ is valid for three years from the certification date and can be renewed through continuing education. That is another reason not to sit it years before you plan to apply for jobs.</p>"
+    },
+    {
+      "id": "beside-the-paper",
+      "h2": "What should you build alongside either one?",
+      "html": "<p>Build a small record of practical work that you can explain out loud. A certificate name tells an interviewer little about how you work, while a clear account of something you set up gives them something to ask about.</p>\n<ul>\n<li>Set up two virtual machines you own, and write down how you hardened one of them.</li>\n<li>Capture your own network traffic and explain one connection from start to finish.</li>\n<li>Read a system log after deliberately typing a wrong password, and note what was recorded.</li>\n<li>Write one page on each: what you did, what broke and how you checked the fix.</li>\n</ul>\n<p>Only test machines and networks you own or have written permission to use. If you are still choosing a direction, see <a href=\"blog-soc-analyst-vs-cloud-security-engineer.html\">SOC analyst or cloud security engineer</a>.</p>\n<p>One caution on salary headlines. BLS reports a <a href=\"https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm\" rel=\"noopener\">median wage of $129,180 for information security analysts in May 2025 and projects 21 percent growth from 2025 to 2035</a>. Those cover the whole occupation, including experienced people, so do not read the median as a starting salary.</p>\n<p>If you want a second opinion on your own plan, I offer <a href=\"career-guidance.html\">career guidance</a>, and you can <a href=\"contact.html#booking\">book a free call</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can I get a cybersecurity job with Security+ and no degree?",
+      "a": "It is possible, since BLS says some workers enter with a high school diploma plus relevant training and certifications. It describes a bachelor's degree as the typical route, and experience in a related IT job is often needed too, so plan for more than the exam."
+    },
+    {
+      "q": "Should I take Security+ while still at university?",
+      "a": "It can fit well once you understand networking, especially if you pair it with labs or an internship. Remember that it is valid for three years, so time it with when you expect to apply for jobs."
+    },
+    {
+      "q": "Is SY0-701 still worth taking?",
+      "a": "It can be if you are close to ready and can sit it before it retires, which is June 11, 2027 for the English exam. If you have barely started, studying for SY0-801 is the cleaner choice."
+    }
+  ],
+  "sources": [
+    {
+      "title": "US Bureau of Labor Statistics: Information Security Analysts",
+      "url": "https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm"
+    },
+    {
+      "title": "US Bureau of Labor Statistics: Computer Support Specialists",
+      "url": "https://www.bls.gov/ooh/computer-and-information-technology/computer-support-specialists.htm"
+    },
+    {
+      "title": "CompTIA: Security+ V8 (SY0-801)",
+      "url": "https://www.comptia.org/en/certifications/security/v8/"
+    },
+    {
+      "title": "CompTIA: Security+ V7 (SY0-701, retiring)",
+      "url": "https://www.comptia.org/en-us/certifications/security/v7/"
+    },
+    {
+      "title": "CompTIA: Certification renewal policy",
+      "url": "https://www.comptia.org/en-us/resources/test-policies/continuing-education-policies/certification-renewal-policy/"
+    }
+  ],
+  "related": [
+    {
+      "title": "Network+ vs Security+ vs CCNA: which to take first?",
+      "href": "blog-network-plus-vs-security-plus-vs-ccna.html"
+    },
+    {
+      "title": "SOC analyst or cloud security engineer: which first?",
+      "href": "blog-soc-analyst-vs-cloud-security-engineer.html"
+    },
+    {
+      "title": "Career guidance",
+      "href": "career-guidance.html"
+    }
+  ],
+  "cta_eyebrow": "Planning your first security job?",
+  "cta_heading": "Book a free call and we will map your next step",
+  "published": "2026-12-03",
+  "modified": "2026-12-03"
+}

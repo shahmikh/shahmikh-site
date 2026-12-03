@@ -21,6 +21,7 @@
 - 2026-11-12: `ap-csa-arraylist-vs-array` (AP CSA ArrayList vs array: which to use and FRQ 3) - topic 7; topic 5 (weekly hours) skipped, College Board gives no hours guidance to cite; topic 2 still blocked
 - 2026-11-16: `debugging-java-error-messages` (Debugging Java for beginners: read the error first) - topic 8; sources: Oracle Java tutorial and Java SE 17/21 API pages; code examples were compiled and run on Java 21
 - 2026-11-19: `java-string-methods-for-beginners` (Java String methods every beginner should know) - topic 14; topics 2, 5 still blocked, 6 and 9 not attempted (comptia.org/bls.gov fetch needed owner approval this run); sources: Java SE 17 String API, College Board AP CSA Java Quick Reference; code compiled and run on Java 21
+- 2026-12-03: `security-plus-or-degree-cybersecurity` (Security+ or a degree for a first cybersecurity job?) - topic 6; BLS and CompTIA pages fetched OK; topic 2 still blocked (IB subject brief gives no criteria), topic 5 still lacks sourced guidance
 
 ## Skipped
 - IB CS internal assessment topic: ibo.org subject guide pages could not be fetched on 2026-10-29, so facts could not be verified. Keep in backlog; retry when the IB guide PDF loads.
@@ -34,7 +35,6 @@
 ## Backlog (use in order, verify every fact before writing)
 2. IB Computer Science internal assessment: how to choose a topic and what the criteria reward
 5. How many hours a week should a student spend on AP computer science? (parent guide; only sourced claims)
-6. Is Security+ or a degree better for a first cybersecurity job? (verify on CompTIA and a labour-statistics source)
 9. AP CSP Explore performance task vs Create task: what each asks for (verify on College Board)
 10. How to learn Python loops and conditionals: a practice routine with runnable examples
 11. IGCSE Computer Science: how to write and trace pseudocode (verify on Cambridge syllabus)
