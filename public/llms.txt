@@ -32,6 +32,7 @@
 - [YouTube](https://www.youtube.com/channel/UCB7mB0eotW74qMWaU1fnaSA)
 
 ## Blog posts (exam guides and study advice)
+- [Python Loops and Conditionals: A Practice Routine](https://shahmikh.com/blog-python-loops-and-conditionals-practice): Learn Python loops and conditionals with a four step routine: predict, trace, run and change. Includes runnable examples, common bugs and a week of tasks.
 - [Security+ or a Degree for a First Cybersecurity Job?](https://shahmikh.com/blog-security-plus-or-degree-cybersecurity): Security+ or a degree for your first cybersecurity job? What US labour data and CompTIA say, a table by situation, and a job advert test you can run.
 - [Java String Methods Every Beginner Should Know](https://shahmikh.com/blog-java-string-methods-for-beginners): Eight Java String methods to learn first, with code that was compiled and run, the index rules, and the equals and immutability bugs beginners hit.
 - [Debugging Java for Beginners: Read the Error First](https://shahmikh.com/blog-debugging-java-error-messages): Java tells you what went wrong and on which line. Here is how to read stack traces and compile errors, and a repeatable process for logic bugs.

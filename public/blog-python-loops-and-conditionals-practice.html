@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Python Loops and Conditionals: A Practice Routine</title>
+<meta name="description" content="Learn Python loops and conditionals with a four step routine: predict, trace, run and change. Includes runnable examples, common bugs and a week of tasks.">
+<meta name="theme-color" content="#0B1B33">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://shahmikh.com/blog-python-loops-and-conditionals-practice">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Python Loops and Conditionals: A Practice Routine">
+<meta property="og:description" content="Learn Python loops and conditionals with a four step routine: predict, trace, run and change. Includes runnable examples, common bugs and a week of tasks.">
+<meta property="og:url" content="https://shahmikh.com/blog-python-loops-and-conditionals-practice">
+<meta property="og:image" content="https://shahmikh.com/headshot.jpg">
+<meta property="article:published_time" content="2026-12-08">
+<meta property="article:modified_time" content="2026-12-08">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Python Loops and Conditionals: A Practice Routine">
+<meta name="twitter:description" content="Learn Python loops and conditionals with a four step routine: predict, trace, run and change. Includes runnable examples, common bugs and a week of tasks.">
+<meta name="twitter:image" content="https://shahmikh.com/headshot.jpg">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="pages.css">
+<link rel="stylesheet" href="theme.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://shahmikh.com/about#person",
+      "name": "Syed Shahmikh Ali",
+      "url": "https://shahmikh.com/about",
+      "image": "https://shahmikh.com/headshot.jpg",
+      "jobTitle": "Tutor and career mentor",
+      "knowsAbout": [
+        "AP Computer Science A",
+        "AP Computer Science Principles",
+        "IB Computer Science",
+        "Java",
+        "Python",
+        "CompTIA Security+",
+        "Cisco CCNA"
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Python Loops and Conditionals: A Practice Routine",
+      "description": "Learn Python loops and conditionals with a four step routine: predict, trace, run and change. Includes runnable examples, common bugs and a week of tasks.",
+      "image": [
+        "https://shahmikh.com/headshot.jpg"
+      ],
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "author": {
+        "@id": "https://shahmikh.com/about#person"
+      },
+      "publisher": {
+        "@id": "https://shahmikh.com/about#person"
+      },
+      "inLanguage": "en",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://shahmikh.com/blog-python-loops-and-conditionals-practice"
+      },
+      "citation": [
+        "https://docs.python.org/3/tutorial/controlflow.html",
+        "https://docs.python.org/3/reference/compound_stmts.html"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shahmikh.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://shahmikh.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Python Loops and Conditionals: A Practice Routine",
+          "item": "https://shahmikh.com/blog-python-loops-and-conditionals-practice"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Should I learn for loops or while loops first?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "I would start with for loops, because the number of passes is set by the list or range and they are easier to trace. Add while loops once you can predict a for loop with an if inside it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my loop stop one number early?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "range does not include its end value. To include 10, use range(1, 11)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to memorise the syntax before practising?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Keep one correct example of if, for and while open beside you and copy the shape. The colons and indentation stick after you have typed them in enough small programs."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav-row">
+    <a href="/" class="brand"><img class="brand-logo" src="logo.svg" width="38" height="38" alt="">Shahmikh</a>
+    <nav class="nav-links" id="nav-links" aria-label="Primary">
+      <a href="courses">Subjects</a><a href="/#how">How it works</a><a href="pricing">Pricing</a><a href="resources">Resources</a><a href="testimonials">Reviews</a><a href="blog" class="is-active">Blog</a><a href="about">About</a><a href="https://portal.shahmikh.com" class="nav-portal" rel="noopener">Portal</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="contact" class="btn btn--ghost">Contact</a>
+      <a href="contact#booking" class="btn btn--primary">Book a free call</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">Python · 6 min read</p>
+      <h1 style="max-width: 24ch;">How to Learn Python Loops and Conditionals: A Practice Routine With Examples</h1>
+      <p class="post-byline">By <a href="about">Syed Shahmikh Ali</a> · Published 2026-12-08 · Updated 2026-12-08</p>
+    </div>
+  </section>
+
+  <article class="section-tight">
+    <div class="container blog-post-body">
+      <p class="post-lead">Learn Python loops and conditionals by predicting what a short program will print, tracing it by hand, running it, then changing one thing and predicting again. Reading more explanations helps less than finding out exactly where your prediction and the computer disagree.</p>
+
+      <div class="takeaways">
+        <h2>Key takeaways</h2>
+        <ul><li>Write your predicted output before you run any code.</li><li>Python runs only the first true branch of an if and elif chain, so put the strictest condition first.</li><li>range stops before the end number, so range(1, 6) gives 1 to 5.</li><li>Before running a while loop, find the line that will make its condition false.</li><li>Do not remove items from a list while looping over it. Build a new list.</li></ul>
+      </div>
+
+      <nav class="toc" aria-label="Contents"><p class="toc-title">In this article</p><ol><li><a href="#routine">What is a good routine for learning loops and conditionals?</a></li><li><a href="#if-elif">How does Python choose between if, elif and else?</a></li><li><a href="#for-range">How do for loops and range work?</a></li><li><a href="#trace">How do you trace a loop by hand?</a></li><li><a href="#while">When should you use while instead of for?</a></li><li><a href="#break-else">What do break, continue and loop else do?</a></li><li><a href="#remove">Why does removing items inside a loop go wrong?</a></li><li><a href="#plan">What should you practise in your first week?</a></li><li><a href="#faq">Frequently asked questions</a></li><li><a href="#sources">Sources</a></li></ol></nav>
+
+      <h2 id="routine">What is a good routine for learning loops and conditionals?</h2>
+      <p>Predict, trace, run, change. Do all four steps on one short program before you move to the next one.</p>
+<ol>
+<li><strong>Predict.</strong> Read the code and write down the exact output you expect.</li>
+<li><strong>Trace.</strong> If there is a loop, make a table with one column per variable and one row per pass.</li>
+<li><strong>Run.</strong> Compare the real output with your prediction. If they differ, find the first row of your table that is wrong.</li>
+<li><strong>Change.</strong> Edit one thing, such as a number or a comparison sign, and predict again before running.</li>
+</ol>
+<p>The step people skip is the first one. Running code and then nodding at the output feels like learning, but it never shows you what you had wrong in your head. A wrong prediction does. Every sample below was run on Python 3.13, so try to predict each one before you read the output.</p>
+
+      <h2 id="if-elif">How does Python choose between if, elif and else?</h2>
+      <p>It checks the conditions from the top and runs the block under the first true one, then skips the rest. The <a href="https://docs.python.org/3/reference/compound_stmts.html" rel="noopener">Python language reference</a> says an <code>if</code> statement "selects exactly one of the suites", where a suite is the indented block.</p>
+<p>That rule makes order matter. What does this print?</p>
+<pre><code>score = 85
+if score &gt;= 50:
+    print("pass")
+elif score &gt;= 80:
+    print("distinction")
+else:
+    print("not yet")</code></pre>
+<p>It prints <code>pass</code>. A score of 85 is at least 80, but it is also at least 50, and that test comes first. The <code>distinction</code> line can never run. Put the strictest condition at the top, then test the values on each side of every boundary:</p>
+<pre><code>for score in [49, 50, 79, 80]:
+    if score &gt;= 80:
+        print(score, "distinction")
+    elif score &gt;= 50:
+        print(score, "pass")
+    else:
+        print(score, "not yet")</code></pre>
+<pre><code>49 not yet
+50 pass
+79 pass
+80 distinction</code></pre>
+<p>Another trap looks like plain English. With <code>answer = "no"</code>, the line <code>if answer == "y" or "yes":</code> still runs its block. Python reads it as two separate tests, and the second one is just the text <code>"yes"</code>, which counts as true because it is not empty. Write <code>if answer == "y" or answer == "yes":</code> instead.</p>
+
+      <h2 id="for-range">How do for loops and range work?</h2>
+      <p>A <code>for</code> loop takes the items of a list, string or other sequence one at a time, and <code>range</code> supplies numbers when you need them. The number you give as the end is not included, which the <a href="https://docs.python.org/3/tutorial/controlflow.html" rel="noopener">official Python tutorial on control flow</a> states directly: "The given end point is never part of the generated sequence."</p>
+<p>Guess all four lines first:</p>
+<pre><code>print(list(range(5)))
+print(list(range(1, 5)))
+print(list(range(1, 6)))
+print(list(range(10, 0, -3)))</code></pre>
+<pre><code>[0, 1, 2, 3, 4]
+[1, 2, 3, 4]
+[1, 2, 3, 4, 5]
+[10, 7, 4, 1]</code></pre>
+<p>So to count from 1 to 5 you write <code>range(1, 6)</code>. The third number is the step, and a negative step counts down.</p>
+
+      <h2 id="trace">How do you trace a loop by hand?</h2>
+      <p>Write one row for each pass through the loop and record every variable after the pass finishes. Here is a loop with a condition inside it:</p>
+<pre><code>total = 0
+for n in range(1, 6):
+    if n % 2 == 1:
+        total = total + n
+print(total)</code></pre>
+<div class="table-wrap"><table class="post-table"><thead><tr><th>n</th><th>Is n odd?</th><th>total after this pass</th></tr></thead><tbody><tr><td>1</td><td>yes</td><td>1</td></tr><tr><td>2</td><td>no</td><td>1</td></tr><tr><td>3</td><td>yes</td><td>4</td></tr><tr><td>4</td><td>no</td><td>4</td></tr><tr><td>5</td><td>yes</td><td>9</td></tr></tbody></table></div>
+<p>The program prints <code>9</code>. Now change <code>range(1, 6)</code> to <code>range(1, 5)</code> and predict again. If you said 4, you have the end point rule. Then move <code>print(total)</code> so it is indented under the <code>for</code> line, and work out how many times it prints. Indentation decides what belongs to the loop, so that one change alters the output a lot.</p>
+
+      <h2 id="while">When should you use while instead of for?</h2>
+      <p>Use <code>for</code> when you are going through a known set of items or a known count. Use <code>while</code> when you repeat until something becomes true or stops being true, and you do not know the number of passes in advance.</p>
+<pre><code>n = 20
+steps = 0
+while n &gt; 1:
+    n = n // 2
+    steps = steps + 1
+print(steps, n)</code></pre>
+<p>This halves <code>n</code> with whole number division until it reaches 1, and prints <code>4 1</code>. Trace it: 20 becomes 10, then 5, then 2, then 1.</p>
+<p>Before you run any <code>while</code> loop, point at the line that will eventually make the condition false. Here it is <code>n = n // 2</code>. Delete that line and the loop never ends, because <code>n</code> stays at 20. If that happens in a terminal, Ctrl+C stops the program.</p>
+
+      <h2 id="break-else">What do break, continue and loop else do?</h2>
+      <p><code>break</code> leaves the innermost loop at once, <code>continue</code> jumps to the next pass, and an <code>else</code> on a loop runs only if the loop ended without a <code>break</code>. The <a href="https://docs.python.org/3/tutorial/controlflow.html" rel="noopener">tutorial's section on else clauses</a> is worth reading, because this one surprises people who think of <code>else</code> as belonging only to <code>if</code>.</p>
+<pre><code>def find(names, target):
+    for name in names:
+        if name == target:
+            print("found", target)
+            break
+    else:
+        print(target, "is not in the list")
+
+find(["Ana", "Ben"], "Ben")
+find(["Ana", "Ben"], "Zed")
+find([], "Zed")</code></pre>
+<pre><code>found Ben
+Zed is not in the list
+Zed is not in the list</code></pre>
+<p>Look at where <code>else</code> sits. It lines up with <code>for</code>, not with <code>if</code>. Indent it one more level and you get a different program that reports "not in the list" once for each name that does not match. Try it and see.</p>
+
+      <h2 id="remove">Why does removing items inside a loop go wrong?</h2>
+      <p>Because the list shifts underneath the loop while the loop is still walking along it, so some items are never looked at. This code is meant to remove every even number:</p>
+<pre><code>nums = [1, 2, 4, 5]
+for x in nums:
+    if x % 2 == 0:
+        nums.remove(x)
+print(nums)</code></pre>
+<p>It prints <code>[1, 4, 5]</code>. After 2 is removed, 4 slides into its position, the loop moves on to the next position, and 4 is skipped. There is no error message. Build a new list instead, which is one of the two fixes the <a href="https://docs.python.org/3/tutorial/controlflow.html" rel="noopener">Python tutorial</a> suggests (the other is looping over a copy):</p>
+<pre><code>nums = [1, 2, 4, 5]
+odds = []
+for x in nums:
+    if x % 2 == 1:
+        odds.append(x)
+print(odds)</code></pre>
+<p>This one prints <code>[1, 5]</code>.</p>
+
+      <h2 id="plan">What should you practise in your first week?</h2>
+      <p>One small program a day, each using the four steps. This is my suggested order, so slow down wherever your predictions keep missing.</p>
+<ol>
+<li>A grade checker with <code>if</code>, <code>elif</code> and <code>else</code>. Test each boundary and the number just below it.</li>
+<li>Print a times table with <code>for</code> and <code>range</code>.</li>
+<li>Add up only the multiples of 3 from 1 to 30. You should get 165.</li>
+<li>Count the vowels in a word by looping over the string.</li>
+<li>A password prompt that uses <code>while</code> and stops after three wrong tries.</li>
+<li>Search a list for a name with <code>break</code>, including the case where the list is empty.</li>
+<li>FizzBuzz for 1 to 15: print Fizz for multiples of 3, Buzz for multiples of 5, FizzBuzz for both, and the number otherwise.</li>
+</ol>
+<p>Write your own FizzBuzz first. This is one working version, and the "both" test has to come first for the same reason the grade checker did:</p>
+<pre><code>for n in range(1, 16):
+    if n % 15 == 0:
+        print("FizzBuzz", end=" ")
+    elif n % 3 == 0:
+        print("Fizz", end=" ")
+    elif n % 5 == 0:
+        print("Buzz", end=" ")
+    else:
+        print(n, end=" ")</code></pre>
+<pre><code>1 2 Fizz 4 Buzz Fizz 7 8 Fizz Buzz 11 Fizz 13 14 FizzBuzz</code></pre>
+<p>If you would like someone to watch you trace and point out where the reasoning slips, I teach Python one to one. See the <a href="courses">computer science courses</a> or <a href="contact#booking">book a free call</a>.</p>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="faq-list">
+        <details class="faq-item"><summary>Should I learn for loops or while loops first? <span class="icon" aria-hidden="true"></span></summary><p>I would start with for loops, because the number of passes is set by the list or range and they are easier to trace. Add while loops once you can predict a for loop with an if inside it.</p></details>
+        <details class="faq-item"><summary>Why does my loop stop one number early? <span class="icon" aria-hidden="true"></span></summary><p>range does not include its end value. To include 10, use range(1, 11).</p></details>
+        <details class="faq-item"><summary>Do I need to memorise the syntax before practising? <span class="icon" aria-hidden="true"></span></summary><p>No. Keep one correct example of if, for and while open beside you and copy the shape. The colons and indentation stick after you have typed them in enough small programs.</p></details>
+      </div>
+
+      <h2 id="sources">Sources</h2>
+      <ul class="post-sources"><li><a href="https://docs.python.org/3/tutorial/controlflow.html" rel="noopener">Python documentation: More Control Flow Tools</a></li><li><a href="https://docs.python.org/3/reference/compound_stmts.html" rel="noopener">Python language reference: Compound statements</a></li></ul>
+
+      <h2>Related reading</h2>
+      <ul class="post-sources"><li><a href="blog-python-or-java-first-language">Python or Java as a first programming language</a></li><li><a href="blog-past-papers-method">How to use past papers for computer science revision</a></li><li><a href="courses">Computer science and Python courses</a></li></ul>
+
+      <aside class="author-box">
+  <img src="headshot.jpg" alt="Syed Shahmikh Ali" width="72" height="72" loading="lazy">
+  <div>
+    <p class="author-name">About the author</p>
+    <p><a href="about">Syed Shahmikh Ali</a> is a Preply Super Tutor, in the top 10% of computer science tutors on Preply, Oxford University Press trained, with a mechatronics engineering background. He teaches AP CSP, AP CSA, IB CS, IGCSE CS, Python, Java, Security+ and CCNA one to one.</p>
+    <p class="post-note">Editorial note: this article is checked against the sources listed above. If you spot a mistake, tell me through the <a href="contact">contact page</a> and I will correct it.</p>
+  </div>
+</aside>
+    </div>
+  </article>
+
+  <section class="on-ink cta-band">
+    <div class="container">
+      <p class="eyebrow">Stuck on loops?</p>
+      <h2>Book a free call and we will trace one together</h2>
+      <a href="contact#booking" class="btn btn--gold">Book a Call</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col"><h4>Syed Shahmikh Ali</h4><p>Engineer turned educator — helping students, parents and career-changers with exam strategy, degree and career decisions, and tech skills.</p></div>
+      <div class="footer-col"><h4>Explore</h4><ul><li><a href="about">About</a></li><li><a href="courses">Courses</a></li><li><a href="pricing">Pricing</a></li><li><a href="resources">Resources</a></li><li><a href="blog">Blog</a></li></ul></div>
+      <div class="footer-col"><h4>Programs</h4><ul><li><a href="kids">Kids AI Program</a></li><li><a href="courses">Security+ &amp; CCNA</a></li><li><a href="courses">AP CSP, CSA &amp; IB CS</a></li><li><a href="career-guidance">Career Guidance</a></li></ul></div>
+      <div class="footer-col"><h4>Connect</h4><ul><li><a href="contact">Contact</a></li><li><a href="faq">FAQ</a></li><li><a href="testimonials">Testimonials</a></li><li><a class="social-link" href="https://www.youtube.com/channel/UCB7mB0eotW74qMWaU1fnaSA" data-network="youtube" rel="noopener" target="_blank">YouTube</a></li><li><a class="social-link" href="https://www.instagram.com/shahmikh.ali" data-network="instagram" rel="noopener" target="_blank">Instagram</a></li><li><a class="social-link" href="https://www.linkedin.com/in/syed-shahmikh-ali-6b962b201/" data-network="linkedin" rel="noopener" target="_blank">LinkedIn</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Syed Shahmikh Ali. All rights reserved. · <a href="privacy">Privacy</a> · <a href="terms">Terms</a></span><span>Teaching students across the US, UK &amp; Europe.</span></div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>

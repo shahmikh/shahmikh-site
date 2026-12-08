@@ -18,7 +18,7 @@
     {
       "id": "short",
       "h2": "Which language should a school student learn first?",
-      "html": "<p>My recommendation is Python first, unless the student is going straight into AP CSA. Python lets a beginner see a result in a few lines, which keeps motivation up while they learn the real ideas: variables, conditions, loops, functions and lists. Those ideas carry into every language.</p>\n<p>If a student is taking AP CSA this year and has never coded, I would start with Java and accept the steeper beginning, because the exam will be written in it. This is my teaching judgement, and the rest of this post shows what the exam bodies actually say so you can check it against your own course.</p>"
+      "html": "<p>My recommendation is Python first, unless the student is going straight into AP CSA. Python lets a beginner see a result in a few lines, which keeps motivation up while they learn the real ideas: variables, conditions, loops, functions and lists. Those ideas carry into every language.</p>\n<p>If a student is taking AP CSA this year and has never coded, I would start with Java and accept the steeper beginning, because the exam will be written in it. This is my teaching judgement, and the rest of this post shows what the exam bodies actually say so you can check it against your own course.</p>\n<p>If Python is your pick, here is a <a href=\"blog-python-loops-and-conditionals-practice.html\">practice routine for loops and conditionals</a>.</p>"
     },
     {
       "id": "exams",

@@ -22,6 +22,7 @@
 - 2026-11-16: `debugging-java-error-messages` (Debugging Java for beginners: read the error first) - topic 8; sources: Oracle Java tutorial and Java SE 17/21 API pages; code examples were compiled and run on Java 21
 - 2026-11-19: `java-string-methods-for-beginners` (Java String methods every beginner should know) - topic 14; topics 2, 5 still blocked, 6 and 9 not attempted (comptia.org/bls.gov fetch needed owner approval this run); sources: Java SE 17 String API, College Board AP CSA Java Quick Reference; code compiled and run on Java 21
 - 2026-12-03: `security-plus-or-degree-cybersecurity` (Security+ or a degree for a first cybersecurity job?) - topic 6; BLS and CompTIA pages fetched OK; topic 2 still blocked (IB subject brief gives no criteria), topic 5 still lacks sourced guidance
+- 2026-12-08: `python-loops-and-conditionals-practice` (Python Loops and Conditionals: A Practice Routine) - topic 10; sources: Python tutorial (control flow) and language reference (compound statements), reached by search then fetch; code run on Python 3.13
 
 ## Skipped
 - IB CS internal assessment topic: ibo.org subject guide pages could not be fetched on 2026-10-29, so facts could not be verified. Keep in backlog; retry when the IB guide PDF loads.
@@ -31,12 +32,12 @@
 - 2026-11-23: scheduled run, no post published. Topic 10 (Python loops and conditionals) needs docs.python.org; WebFetch on docs.python.org returned PROVENANCE_REQUIRED (permission prompt not answered, unattended), so no source could be verified. Topics 6 and 9 need comptia.org/bls.gov/College Board pages, same fetch limits. Topic 9 also needs a check: the AP CSP Explore task may no longer exist. Retry when fetches are approved.
 - 2026-11-26: scheduled run, no post published. WebFetch returned PROVENANCE_REQUIRED (permission prompt unanswered, unattended) for docs.python.org (topic 10) and cambridgeinternational.org (topic 11), so no source could be verified. Topics 2, 5, 6, 9, 12, 13 need other external pages. Same cause as the 2026-11-23 skip: fetch permission for these domains needs to be approved or allowlisted for scheduled runs.
 - 2026-11-30: scheduled run, no post published. WebFetch returned PROVENANCE_REQUIRED (permission prompt unanswered, unattended) for docs.python.org (topic 10) and cambridgeinternational.org syllabus and programme pages (topic 11), so no source could be verified. Same cause as the 2026-11-23 and 2026-11-26 skips. Fetch permission for docs.python.org, cambridgeinternational.org, collegeboard.org, comptia.org and cisco.com needs to be allowlisted for scheduled runs.
+- 2026-12-08: topic 2 skipped again (ibo.org 2027 guide PDF returned a client error). Topic 5 still has no sourced hours guidance. Topic 9 not attempted: its premise (an AP CSP Explore task alongside Create) looks out of date and should be replaced. Topic 10 published instead.
 
 ## Backlog (use in order, verify every fact before writing)
 2. IB Computer Science internal assessment: how to choose a topic and what the criteria reward
 5. How many hours a week should a student spend on AP computer science? (parent guide; only sourced claims)
 9. AP CSP Explore performance task vs Create task: what each asks for (verify on College Board)
-10. How to learn Python loops and conditionals: a practice routine with runnable examples
 11. IGCSE Computer Science: how to write and trace pseudocode (verify on Cambridge syllabus)
 12. Cisco Packet Tracer for CCNA: what to practise first (verify on Cisco Networking Academy)
 13. Study schedule for a student balancing AP computer science with other subjects (sourced claims only)
