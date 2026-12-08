@@ -31,3 +31,13 @@ The owner asked for two posts a week, written with the SEO skill in `blog-routin
 - Do not change existing posts beyond adding one internal link.
 - Quality over volume. If a topic has no real angle, swap it for a better one.
 - Owner decision (2026-10-29): do not add any "written with AI assistance" wording to posts. The owner reviews every post himself. Links in posts use a highlight style (theme.css), not underlines; do not add underline styling.
+
+## Fetching sources in unattended runs (added 2026-12-08)
+
+Runs on 23, 26 and 30 Nov published nothing because WebFetch refused composed URLs (PROVENANCE_REQUIRED / URL_NOT_ON_ALLOWLIST) and nobody was there to approve. Do this instead:
+
+- **Search first, then fetch the result link.** WebFetch only opens a URL that a WebSearch result (or the owner) supplied. For each official page you need (docs.python.org, cambridgeinternational.org, collegeboard.org, comptia.org, cisco.com, ibo.org), run a WebSearch that surfaces it, then WebFetch exactly the URL the result gave. Never type a URL from memory into WebFetch.
+- **GitHub works from the shell.** `curl` to raw.githubusercontent.com is allowed. Python docs source is in python/cpython under Doc/, so you can read the tutorial text there and cite the matching docs.python.org page you also reached through search.
+- **Run the code.** Python and Java are installed. Every code sample in a post must be run in this session and the output pasted from the real run.
+- **Never end a run with nothing.** If the first backlog topic cannot be sourced after a search-then-fetch attempt, log it under Skipped and move to the next topic. Keep going until one topic can be fully verified. Topics 10 (Python loops) and 14-style Java posts can be written mostly from code you ran plus the official page reached through search.
+- Only log a run as skipped if every remaining topic fails this way, and say which pages failed and how.
