@@ -21,3 +21,13 @@ free-guide AI prompts (6 Nov)
   - 14 Nov subject-or-habits (two-card diagnosis) -> Raising a Future Tech Kid -> blog-subject-or-study-habits
   - 16 Nov java-code (code window) -> AP CS & IB -> blog-java-oop-classes-inheritance-polymorphism
   Next weekly run should start at 18 Nov, one pin per day.
+
+- 2026-12-08: Pinterest had 0 scheduled pins (the weekly task was left disabled after the 8 Nov pause, so nothing ran after 17 Nov). Owner asked to fix it; 7 new pins scheduled by hand, all with alt text, 12:00 PKT, 7 new styles (pin-styles/mk3.py):
+  - 9 Dec java-cheatsheet (cheat-sheet table) -> AP CS & IB -> blog-java-string-methods-for-beginners
+  - 10 Dec csp-waffle (70-square waffle chart) -> AP CS & IB -> blog-ap-csp-multiple-choice
+  - 11 Dec debug-flow (decision flowchart) -> AP CS & IB -> blog-debugging-java-error-messages
+  - 12 Dec secplus-timeline (vertical timeline) -> Cybersecurity Career Roadmap -> blog-security-plus-or-degree-cybersecurity
+  - 13 Dec igcse-grid (numbered topic grid) -> AP CS & IB -> blog-igcse-computer-science-paper-1
+  - 14 Dec arraylist-warning (hazard poster) -> AP CS & IB -> blog-ap-csa-arraylist-vs-array
+  - 15 Dec two-doors (two-door choice) -> Cybersecurity Career Roadmap -> blog-soc-analyst-vs-cloud-security-engineer
+  Weekly task re-enabled 8 Dec; next run Wed 9 Dec 11:17 PKT should start at 16 Dec. Pin builder notes: date field is DD/MM/YYYY; default board changes, always pick it; title over about 25 characters wraps and shifts fields, so screenshot after typing the title.
