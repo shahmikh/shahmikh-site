@@ -31,3 +31,13 @@ free-guide AI prompts (6 Nov)
   - 14 Dec arraylist-warning (hazard poster) -> AP CS & IB -> blog-ap-csa-arraylist-vs-array
   - 15 Dec two-doors (two-door choice) -> Cybersecurity Career Roadmap -> blog-soc-analyst-vs-cloud-security-engineer
   Weekly task re-enabled 8 Dec; next run Wed 9 Dec 11:17 PKT should start at 16 Dec. Pin builder notes: date field is DD/MM/YYYY; default board changes, always pick it; title over about 25 characters wraps and shifts fields, so screenshot after typing the title.
+
+- 2026-12-09: weekly run scheduled 7 new pins (all with alt text, 12:00 PKT, 7 new styles in pin-styles/mk4.py; one per day):
+  - 16 Dec py-quiz (quiz card with answer reveal) -> AP CS & IB -> blog-python-loops-and-conditionals-practice
+  - 17 Dec cert-ticket (boarding pass) -> Cybersecurity Career Roadmap -> blog-network-plus-vs-security-plus-vs-ccna
+  - 18 Dec ccna-calendar (Feb 2027 calendar) -> Cybersecurity Career Roadmap -> blog-ccna-200-301-exam-guide
+  - 19 Dec recursion-stack (call stack trace) -> AP CS & IB -> blog-ap-csa-recursion-2d-arrays
+  - 20 Dec csa-venn (Venn diagram) -> AP CS & IB -> blog-ap-csa-recursion-2d-arrays
+  - 21 Dec py-diff (code diff) -> AP CS & IB -> blog-python-loops-and-conditionals-practice
+  - 22 Dec kids-sticky (sticky-note board) -> Raising a Future Tech Kid -> /kids
+  Next weekly run should start at 23 Dec. Ideas not yet used: podium/ranking, receipt/ticket stub, progress meter, terminal window, flashcard flip. Builder notes: scheduled-pins page showed 6 pins (10 to 15 Dec) at start; calendar popup day cells are at y=266 (14-20) and y=306 (21-27); open the calendar via the icon, typing the date does not work.
