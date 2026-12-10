@@ -32,6 +32,7 @@
 - [YouTube](https://www.youtube.com/channel/UCB7mB0eotW74qMWaU1fnaSA)
 
 ## Blog posts (exam guides and study advice)
+- [IGCSE Computer Science Pseudocode: Write and Trace It](https://shahmikh.com/blog-igcse-computer-science-pseudocode): How to write IGCSE Computer Science (0478) pseudocode the Cambridge way, trace it with a table, and stop Python habits from slipping into your answers.
 - [Python Loops and Conditionals: A Practice Routine](https://shahmikh.com/blog-python-loops-and-conditionals-practice): Learn Python loops and conditionals with a four step routine: predict, trace, run and change. Includes runnable examples, common bugs and a week of tasks.
 - [Security+ or a Degree for a First Cybersecurity Job?](https://shahmikh.com/blog-security-plus-or-degree-cybersecurity): Security+ or a degree for your first cybersecurity job? What US labour data and CompTIA say, a table by situation, and a job advert test you can run.
 - [Java String Methods Every Beginner Should Know](https://shahmikh.com/blog-java-string-methods-for-beginners): Eight Java String methods to learn first, with code that was compiled and run, the index rules, and the equals and immutability bugs beginners hit.

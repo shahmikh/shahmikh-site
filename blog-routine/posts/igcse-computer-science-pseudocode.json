@@ -1,0 +1,91 @@
+{
+  "slug": "igcse-computer-science-pseudocode",
+  "title": "IGCSE Computer Science Pseudocode: Write and Trace It",
+  "h1": "IGCSE Computer Science Pseudocode: How to Write It and Trace It",
+  "description": "How to write IGCSE Computer Science (0478) pseudocode the Cambridge way, trace it with a table, and stop Python habits from slipping into your answers.",
+  "eyebrow": "Cambridge IGCSE Computer Science",
+  "read_min": 6,
+  "card_summary": "The Cambridge pseudocode forms, a worked trace table, and the Python habits that slip into 0478 answers.",
+  "lead": "Write IGCSE Computer Science (0478) pseudocode in the format printed in the syllabus, not in a style of your own or in Python by another name. To trace it, make one column for each variable and the output, then record each change in the order the lines run.",
+  "takeaways": [
+    "Cambridge says candidates should follow the pseudocode given in the syllabus and not use their own versions.",
+    "A FOR loop includes its end value, so FOR Index &larr; 1 TO 4 runs four times.",
+    "WHILE tests before the loop body. REPEAT tests after it, so the body always runs at least once.",
+    "In a trace table, write a new value only when a line changes it or outputs it.",
+    "Python knowledge helps with the logic, but =, //, % and range need translating."
+  ],
+  "sections": [
+    {
+      "id": "style",
+      "h2": "Does Cambridge accept any pseudocode style?",
+      "html": "<p>No. Cambridge's <a href=\"https://help.cambridgeinternational.org/hc/en-gb/articles/23007029318034-Will-my-students-be-given-credit-regardless-of-the-pseudocode-style-used-provided-it-is-consistent\" rel=\"noopener\">help centre answer on pseudocode style</a> says candidates are expected to follow the pseudocode in the syllabus and should not use their own versions. Being consistent in a style you made up is not the same thing.</p>\n<p>The format is set out in section 4 of the <a href=\"https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf\" rel=\"noopener\">0478 syllabus for 2026, 2027 and 2028</a>. The same document says solutions written in programming code get no marks where a coding answer is needed in Paper 2. The exception is the 15-mark scenario question, where you can use pseudocode, Python, Visual Basic or Java.</p>\n<p>The year on the syllabus means the year you sit the exam. If yours is 2029 or later, use that syllabus instead of this post.</p>"
+    },
+    {
+      "id": "forms",
+      "h2": "Which pseudocode forms should you know by heart?",
+      "html": "<p>Learn declaration, assignment, input and output, selection and the three loops until you can write them without looking. These follow the forms in the <a href=\"https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf\" rel=\"noopener\">syllabus pseudocode section</a>:</p>\n<pre><code>DECLARE Mark : INTEGER\nDECLARE Marks : ARRAY[1:30] OF INTEGER\nTotal ← 0\nINPUT Mark\nOUTPUT \"Total is \", Total\n\nIF Mark &gt;= 50\n  THEN\n    OUTPUT \"Pass\"\n  ELSE\n    OUTPUT \"Not yet\"\nENDIF\n\nCASE OF Choice\n  1 : OUTPUT \"Add\"\n  2 : OUTPUT \"Delete\"\n  OTHERWISE OUTPUT \"Try again\"\nENDCASE\n\nFOR Index ← 1 TO 30\n    Marks[Index] ← 0\nNEXT Index\n\nWHILE Mark &lt;&gt; -1 DO\n    INPUT Mark\nENDWHILE\n\nREPEAT\n    INPUT Mark\nUNTIL Mark &gt;= 0 AND Mark &lt;= 100</code></pre>\n<p>These are separate examples, not one program. The comparison signs are <code>=</code>, <code>&lt;</code>, <code>&lt;=</code>, <code>&gt;</code>, <code>&gt;=</code> and <code>&lt;&gt;</code> (not equal), and you combine conditions with <code>AND</code>, <code>OR</code> and <code>NOT</code>. Comments start with <code>//</code>.</p>"
+    },
+    {
+      "id": "loops",
+      "h2": "Which loop should you choose?",
+      "html": "<p>Use FOR when you know how many times to repeat, REPEAT when the body must run at least once, and WHILE when it might not need to run at all.</p>\n<div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th>The question says</th><th>Use</th><th>Why</th></tr></thead><tbody><tr><td>Input 30 marks</td><td>FOR</td><td>The count is fixed</td></tr><tr><td>Keep asking until the mark is valid</td><td>REPEAT ... UNTIL</td><td>You must ask once before you can check</td></tr><tr><td>Process values until -1 is entered</td><td>WHILE ... DO</td><td>The first value might already be -1</td></tr></tbody></table></div>\n<p>Watch the direction of the condition. REPEAT stops when its condition becomes true. WHILE carries on while its condition is true. If you swap one loop for the other, you usually have to reverse the condition too. For a valid mark from 0 to 100, REPEAT ends with <code>UNTIL Mark &gt;= 0 AND Mark &lt;= 100</code>, while the WHILE version starts with <code>WHILE Mark &lt; 0 OR Mark &gt; 100 DO</code>.</p>"
+    },
+    {
+      "id": "python",
+      "h2": "Which Python habits cause trouble in pseudocode?",
+      "html": "<p>The ones that look almost right. If you learn Python in class, check your answers against this list before you move on. The pseudocode column follows the <a href=\"https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf\" rel=\"noopener\">Cambridge syllabus</a>.</p>\n<div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th>In Python</th><th>In Cambridge pseudocode</th></tr></thead><tbody><tr><td><code>total = 0</code></td><td><code>Total &larr; 0</code></td></tr><tr><td><code>==</code> and <code>!=</code></td><td><code>=</code> and <code>&lt;&gt;</code></td></tr><tr><td><code>print()</code></td><td><code>OUTPUT</code></td></tr><tr><td><code>17 // 5</code> gives 3</td><td><code>DIV(17, 5)</code></td></tr><tr><td><code>17 % 5</code> gives 2</td><td><code>MOD(17, 5)</code></td></tr><tr><td><code>range(1, 5)</code> gives 1 to 4</td><td><code>FOR Index &larr; 1 TO 4</code></td></tr><tr><td><code>elif</code></td><td>A nested <code>IF</code> inside <code>ELSE</code>, or <code>CASE OF</code> for single values</td></tr><tr><td>Indentation ends a block</td><td><code>ENDIF</code>, <code>ENDWHILE</code>, <code>NEXT</code></td></tr></tbody></table></div>\n<p>Array bounds are the other one. Python lists start at 0, but a pseudocode array starts and ends where its declaration says. Read the bounds in the question before you write the loop.</p>"
+    },
+    {
+      "id": "trace",
+      "h2": "How do you complete a trace table?",
+      "html": "<p>Run the algorithm line by line as if you were the computer, and write down only what the lines tell you to. The <a href=\"https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf\" rel=\"noopener\">syllabus</a> lists completing a trace table to document a dry-run of an algorithm as a skill in topic 7. Here is an example I wrote, with the inputs 62, 48, 90, 56 and -1.</p>\n<pre><code>Total ← 0\nCount ← 0\nHighest ← 0\nINPUT Mark\nWHILE Mark &lt;&gt; -1 DO\n    IF Mark &gt; Highest\n      THEN\n        Highest ← Mark\n    ENDIF\n    Total ← Total + Mark\n    Count ← Count + 1\n    INPUT Mark\nENDWHILE\nIF Count &gt; 0\n  THEN\n    OUTPUT Total / Count, Highest\n  ELSE\n    OUTPUT \"No marks\"\nENDIF</code></pre>\n<div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th>Mark</th><th>Highest</th><th>Total</th><th>Count</th><th>OUTPUT</th></tr></thead><tbody><tr><td></td><td>0</td><td>0</td><td>0</td><td></td></tr><tr><td>62</td><td>62</td><td>62</td><td>1</td><td></td></tr><tr><td>48</td><td></td><td>110</td><td>2</td><td></td></tr><tr><td>90</td><td>90</td><td>200</td><td>3</td><td></td></tr><tr><td>56</td><td></td><td>256</td><td>4</td><td></td></tr><tr><td>-1</td><td></td><td></td><td></td><td>64, 90</td></tr></tbody></table></div>\n<p>A blank cell means the value did not change. The -1 appears in the Mark column because it was input, but it is never added to Total or counted. That is the job of the second <code>INPUT</code> sitting at the bottom of the loop. Move it to the top of the loop body and the program skips 62 and adds -1 into the total.</p>\n<p>An exam question gives you its own table layout, so follow its columns and its instructions about blanks.</p>"
+    },
+    {
+      "id": "practise",
+      "h2": "How should you practise pseudocode?",
+      "html": "<p>Write it by hand, trace it on test values, then change one line and trace again. This is my suggested routine:</p>\n<ol>\n<li>Copy each loop form from memory, then compare it with the syllabus.</li>\n<li>Solve a small task on paper: total, average, highest value, or search a list.</li>\n<li>Trace it with a normal input, a boundary input such as 0 or 100, and an empty case such as -1 straight away.</li>\n<li>Check every IF has an ENDIF, every WHILE an ENDWHILE and every FOR a NEXT.</li>\n</ol>\n<p>Try this one before reading the answer under the code. What is output?</p>\n<pre><code>Total ← 0\nFOR Index ← 1 TO 4\n    IF MOD(Index, 2) = 0\n      THEN\n        Total ← Total + Index * 10\n      ELSE\n        Total ← Total - 1\n    ENDIF\nNEXT Index\nOUTPUT Total</code></pre>\n<p>The answer is 58. Total goes -1, 19, 18, 58. If you got something else, find the first value in your table that differs from that list.</p>\n<p>For the rest of the paper, see <a href=\"blog-igcse-computer-science-paper-2.html\">how to revise IGCSE Computer Science Paper 2</a>. If you want someone to check your trace tables with you, see my <a href=\"courses.html\">computer science courses</a> or <a href=\"contact.html#booking\">book a free call</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can I write Python instead of pseudocode in 0478?",
+      "a": "Only for the 15-mark scenario question, going by the 2026 to 2028 syllabus. Elsewhere, where a coding answer is needed, it must be in pseudocode."
+    },
+    {
+      "q": "Is there an ELSE IF in Cambridge pseudocode?",
+      "a": "The syllabus pseudocode section shows IF with an optional ELSE and no ELSE IF keyword. Put another IF inside the ELSE branch, or use CASE OF when you are matching single values."
+    },
+    {
+      "q": "Does a FOR loop include the last number?",
+      "a": "Yes. FOR Index &larr; 1 TO 10 runs for 1 through 10, and if both numbers are the same the loop runs once."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cambridge International: IGCSE Computer Science 0478 syllabus 2026 to 2028",
+      "url": "https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "title": "Cambridge help centre: pseudocode style in exams",
+      "url": "https://help.cambridgeinternational.org/hc/en-gb/articles/23007029318034-Will-my-students-be-given-credit-regardless-of-the-pseudocode-style-used-provided-it-is-consistent"
+    }
+  ],
+  "related": [
+    {
+      "title": "IGCSE Computer Science Paper 2: how to revise it",
+      "href": "blog-igcse-computer-science-paper-2.html"
+    },
+    {
+      "title": "Python loops and conditionals: a practice routine",
+      "href": "blog-python-loops-and-conditionals-practice.html"
+    },
+    {
+      "title": "Computer science courses",
+      "href": "courses.html"
+    }
+  ],
+  "cta_eyebrow": "Stuck on trace tables?",
+  "cta_heading": "Book a free call and we will trace one together",
+  "published": "2026-12-10",
+  "modified": "2026-12-10"
+}

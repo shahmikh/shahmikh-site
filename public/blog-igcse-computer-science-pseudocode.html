@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IGCSE Computer Science Pseudocode: Write and Trace It</title>
+<meta name="description" content="How to write IGCSE Computer Science (0478) pseudocode the Cambridge way, trace it with a table, and stop Python habits from slipping into your answers.">
+<meta name="theme-color" content="#0B1B33">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://shahmikh.com/blog-igcse-computer-science-pseudocode">
+<meta property="og:type" content="article">
+<meta property="og:title" content="IGCSE Computer Science Pseudocode: Write and Trace It">
+<meta property="og:description" content="How to write IGCSE Computer Science (0478) pseudocode the Cambridge way, trace it with a table, and stop Python habits from slipping into your answers.">
+<meta property="og:url" content="https://shahmikh.com/blog-igcse-computer-science-pseudocode">
+<meta property="og:image" content="https://shahmikh.com/headshot.jpg">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:modified_time" content="2026-12-10">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="IGCSE Computer Science Pseudocode: Write and Trace It">
+<meta name="twitter:description" content="How to write IGCSE Computer Science (0478) pseudocode the Cambridge way, trace it with a table, and stop Python habits from slipping into your answers.">
+<meta name="twitter:image" content="https://shahmikh.com/headshot.jpg">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="pages.css">
+<link rel="stylesheet" href="theme.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://shahmikh.com/about#person",
+      "name": "Syed Shahmikh Ali",
+      "url": "https://shahmikh.com/about",
+      "image": "https://shahmikh.com/headshot.jpg",
+      "jobTitle": "Tutor and career mentor",
+      "knowsAbout": [
+        "AP Computer Science A",
+        "AP Computer Science Principles",
+        "IB Computer Science",
+        "Java",
+        "Python",
+        "CompTIA Security+",
+        "Cisco CCNA"
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "IGCSE Computer Science Pseudocode: Write and Trace It",
+      "description": "How to write IGCSE Computer Science (0478) pseudocode the Cambridge way, trace it with a table, and stop Python habits from slipping into your answers.",
+      "image": [
+        "https://shahmikh.com/headshot.jpg"
+      ],
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "author": {
+        "@id": "https://shahmikh.com/about#person"
+      },
+      "publisher": {
+        "@id": "https://shahmikh.com/about#person"
+      },
+      "inLanguage": "en",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://shahmikh.com/blog-igcse-computer-science-pseudocode"
+      },
+      "citation": [
+        "https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf",
+        "https://help.cambridgeinternational.org/hc/en-gb/articles/23007029318034-Will-my-students-be-given-credit-regardless-of-the-pseudocode-style-used-provided-it-is-consistent"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shahmikh.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://shahmikh.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "IGCSE Computer Science Pseudocode: Write and Trace It",
+          "item": "https://shahmikh.com/blog-igcse-computer-science-pseudocode"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I write Python instead of pseudocode in 0478?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only for the 15-mark scenario question, going by the 2026 to 2028 syllabus. Elsewhere, where a coding answer is needed, it must be in pseudocode."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there an ELSE IF in Cambridge pseudocode?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The syllabus pseudocode section shows IF with an optional ELSE and no ELSE IF keyword. Put another IF inside the ELSE branch, or use CASE OF when you are matching single values."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a FOR loop include the last number?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. FOR Index &larr; 1 TO 10 runs for 1 through 10, and if both numbers are the same the loop runs once."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav-row">
+    <a href="/" class="brand"><img class="brand-logo" src="logo.svg" width="38" height="38" alt="">Shahmikh</a>
+    <nav class="nav-links" id="nav-links" aria-label="Primary">
+      <a href="courses">Subjects</a><a href="/#how">How it works</a><a href="pricing">Pricing</a><a href="resources">Resources</a><a href="testimonials">Reviews</a><a href="blog" class="is-active">Blog</a><a href="about">About</a><a href="https://portal.shahmikh.com" class="nav-portal" rel="noopener">Portal</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="contact" class="btn btn--ghost">Contact</a>
+      <a href="contact#booking" class="btn btn--primary">Book a free call</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">Cambridge IGCSE Computer Science · 6 min read</p>
+      <h1 style="max-width: 24ch;">IGCSE Computer Science Pseudocode: How to Write It and Trace It</h1>
+      <p class="post-byline">By <a href="about">Syed Shahmikh Ali</a> · Published 2026-12-10 · Updated 2026-12-10</p>
+    </div>
+  </section>
+
+  <article class="section-tight">
+    <div class="container blog-post-body">
+      <p class="post-lead">Write IGCSE Computer Science (0478) pseudocode in the format printed in the syllabus, not in a style of your own or in Python by another name. To trace it, make one column for each variable and the output, then record each change in the order the lines run.</p>
+
+      <div class="takeaways">
+        <h2>Key takeaways</h2>
+        <ul><li>Cambridge says candidates should follow the pseudocode given in the syllabus and not use their own versions.</li><li>A FOR loop includes its end value, so FOR Index &larr; 1 TO 4 runs four times.</li><li>WHILE tests before the loop body. REPEAT tests after it, so the body always runs at least once.</li><li>In a trace table, write a new value only when a line changes it or outputs it.</li><li>Python knowledge helps with the logic, but =, //, % and range need translating.</li></ul>
+      </div>
+
+      <nav class="toc" aria-label="Contents"><p class="toc-title">In this article</p><ol><li><a href="#style">Does Cambridge accept any pseudocode style?</a></li><li><a href="#forms">Which pseudocode forms should you know by heart?</a></li><li><a href="#loops">Which loop should you choose?</a></li><li><a href="#python">Which Python habits cause trouble in pseudocode?</a></li><li><a href="#trace">How do you complete a trace table?</a></li><li><a href="#practise">How should you practise pseudocode?</a></li><li><a href="#faq">Frequently asked questions</a></li><li><a href="#sources">Sources</a></li></ol></nav>
+
+      <h2 id="style">Does Cambridge accept any pseudocode style?</h2>
+      <p>No. Cambridge's <a href="https://help.cambridgeinternational.org/hc/en-gb/articles/23007029318034-Will-my-students-be-given-credit-regardless-of-the-pseudocode-style-used-provided-it-is-consistent" rel="noopener">help centre answer on pseudocode style</a> says candidates are expected to follow the pseudocode in the syllabus and should not use their own versions. Being consistent in a style you made up is not the same thing.</p>
+<p>The format is set out in section 4 of the <a href="https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf" rel="noopener">0478 syllabus for 2026, 2027 and 2028</a>. The same document says solutions written in programming code get no marks where a coding answer is needed in Paper 2. The exception is the 15-mark scenario question, where you can use pseudocode, Python, Visual Basic or Java.</p>
+<p>The year on the syllabus means the year you sit the exam. If yours is 2029 or later, use that syllabus instead of this post.</p>
+
+      <h2 id="forms">Which pseudocode forms should you know by heart?</h2>
+      <p>Learn declaration, assignment, input and output, selection and the three loops until you can write them without looking. These follow the forms in the <a href="https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf" rel="noopener">syllabus pseudocode section</a>:</p>
+<pre><code>DECLARE Mark : INTEGER
+DECLARE Marks : ARRAY[1:30] OF INTEGER
+Total ← 0
+INPUT Mark
+OUTPUT "Total is ", Total
+
+IF Mark &gt;= 50
+  THEN
+    OUTPUT "Pass"
+  ELSE
+    OUTPUT "Not yet"
+ENDIF
+
+CASE OF Choice
+  1 : OUTPUT "Add"
+  2 : OUTPUT "Delete"
+  OTHERWISE OUTPUT "Try again"
+ENDCASE
+
+FOR Index ← 1 TO 30
+    Marks[Index] ← 0
+NEXT Index
+
+WHILE Mark &lt;&gt; -1 DO
+    INPUT Mark
+ENDWHILE
+
+REPEAT
+    INPUT Mark
+UNTIL Mark &gt;= 0 AND Mark &lt;= 100</code></pre>
+<p>These are separate examples, not one program. The comparison signs are <code>=</code>, <code>&lt;</code>, <code>&lt;=</code>, <code>&gt;</code>, <code>&gt;=</code> and <code>&lt;&gt;</code> (not equal), and you combine conditions with <code>AND</code>, <code>OR</code> and <code>NOT</code>. Comments start with <code>//</code>.</p>
+
+      <h2 id="loops">Which loop should you choose?</h2>
+      <p>Use FOR when you know how many times to repeat, REPEAT when the body must run at least once, and WHILE when it might not need to run at all.</p>
+<div class="table-wrap"><table class="post-table"><thead><tr><th>The question says</th><th>Use</th><th>Why</th></tr></thead><tbody><tr><td>Input 30 marks</td><td>FOR</td><td>The count is fixed</td></tr><tr><td>Keep asking until the mark is valid</td><td>REPEAT ... UNTIL</td><td>You must ask once before you can check</td></tr><tr><td>Process values until -1 is entered</td><td>WHILE ... DO</td><td>The first value might already be -1</td></tr></tbody></table></div>
+<p>Watch the direction of the condition. REPEAT stops when its condition becomes true. WHILE carries on while its condition is true. If you swap one loop for the other, you usually have to reverse the condition too. For a valid mark from 0 to 100, REPEAT ends with <code>UNTIL Mark &gt;= 0 AND Mark &lt;= 100</code>, while the WHILE version starts with <code>WHILE Mark &lt; 0 OR Mark &gt; 100 DO</code>.</p>
+
+      <h2 id="python">Which Python habits cause trouble in pseudocode?</h2>
+      <p>The ones that look almost right. If you learn Python in class, check your answers against this list before you move on. The pseudocode column follows the <a href="https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf" rel="noopener">Cambridge syllabus</a>.</p>
+<div class="table-wrap"><table class="post-table"><thead><tr><th>In Python</th><th>In Cambridge pseudocode</th></tr></thead><tbody><tr><td><code>total = 0</code></td><td><code>Total &larr; 0</code></td></tr><tr><td><code>==</code> and <code>!=</code></td><td><code>=</code> and <code>&lt;&gt;</code></td></tr><tr><td><code>print()</code></td><td><code>OUTPUT</code></td></tr><tr><td><code>17 // 5</code> gives 3</td><td><code>DIV(17, 5)</code></td></tr><tr><td><code>17 % 5</code> gives 2</td><td><code>MOD(17, 5)</code></td></tr><tr><td><code>range(1, 5)</code> gives 1 to 4</td><td><code>FOR Index &larr; 1 TO 4</code></td></tr><tr><td><code>elif</code></td><td>A nested <code>IF</code> inside <code>ELSE</code>, or <code>CASE OF</code> for single values</td></tr><tr><td>Indentation ends a block</td><td><code>ENDIF</code>, <code>ENDWHILE</code>, <code>NEXT</code></td></tr></tbody></table></div>
+<p>Array bounds are the other one. Python lists start at 0, but a pseudocode array starts and ends where its declaration says. Read the bounds in the question before you write the loop.</p>
+
+      <h2 id="trace">How do you complete a trace table?</h2>
+      <p>Run the algorithm line by line as if you were the computer, and write down only what the lines tell you to. The <a href="https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf" rel="noopener">syllabus</a> lists completing a trace table to document a dry-run of an algorithm as a skill in topic 7. Here is an example I wrote, with the inputs 62, 48, 90, 56 and -1.</p>
+<pre><code>Total ← 0
+Count ← 0
+Highest ← 0
+INPUT Mark
+WHILE Mark &lt;&gt; -1 DO
+    IF Mark &gt; Highest
+      THEN
+        Highest ← Mark
+    ENDIF
+    Total ← Total + Mark
+    Count ← Count + 1
+    INPUT Mark
+ENDWHILE
+IF Count &gt; 0
+  THEN
+    OUTPUT Total / Count, Highest
+  ELSE
+    OUTPUT "No marks"
+ENDIF</code></pre>
+<div class="table-wrap"><table class="post-table"><thead><tr><th>Mark</th><th>Highest</th><th>Total</th><th>Count</th><th>OUTPUT</th></tr></thead><tbody><tr><td></td><td>0</td><td>0</td><td>0</td><td></td></tr><tr><td>62</td><td>62</td><td>62</td><td>1</td><td></td></tr><tr><td>48</td><td></td><td>110</td><td>2</td><td></td></tr><tr><td>90</td><td>90</td><td>200</td><td>3</td><td></td></tr><tr><td>56</td><td></td><td>256</td><td>4</td><td></td></tr><tr><td>-1</td><td></td><td></td><td></td><td>64, 90</td></tr></tbody></table></div>
+<p>A blank cell means the value did not change. The -1 appears in the Mark column because it was input, but it is never added to Total or counted. That is the job of the second <code>INPUT</code> sitting at the bottom of the loop. Move it to the top of the loop body and the program skips 62 and adds -1 into the total.</p>
+<p>An exam question gives you its own table layout, so follow its columns and its instructions about blanks.</p>
+
+      <h2 id="practise">How should you practise pseudocode?</h2>
+      <p>Write it by hand, trace it on test values, then change one line and trace again. This is my suggested routine:</p>
+<ol>
+<li>Copy each loop form from memory, then compare it with the syllabus.</li>
+<li>Solve a small task on paper: total, average, highest value, or search a list.</li>
+<li>Trace it with a normal input, a boundary input such as 0 or 100, and an empty case such as -1 straight away.</li>
+<li>Check every IF has an ENDIF, every WHILE an ENDWHILE and every FOR a NEXT.</li>
+</ol>
+<p>Try this one before reading the answer under the code. What is output?</p>
+<pre><code>Total ← 0
+FOR Index ← 1 TO 4
+    IF MOD(Index, 2) = 0
+      THEN
+        Total ← Total + Index * 10
+      ELSE
+        Total ← Total - 1
+    ENDIF
+NEXT Index
+OUTPUT Total</code></pre>
+<p>The answer is 58. Total goes -1, 19, 18, 58. If you got something else, find the first value in your table that differs from that list.</p>
+<p>For the rest of the paper, see <a href="blog-igcse-computer-science-paper-2">how to revise IGCSE Computer Science Paper 2</a>. If you want someone to check your trace tables with you, see my <a href="courses">computer science courses</a> or <a href="contact#booking">book a free call</a>.</p>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="faq-list">
+        <details class="faq-item"><summary>Can I write Python instead of pseudocode in 0478? <span class="icon" aria-hidden="true"></span></summary><p>Only for the 15-mark scenario question, going by the 2026 to 2028 syllabus. Elsewhere, where a coding answer is needed, it must be in pseudocode.</p></details>
+        <details class="faq-item"><summary>Is there an ELSE IF in Cambridge pseudocode? <span class="icon" aria-hidden="true"></span></summary><p>The syllabus pseudocode section shows IF with an optional ELSE and no ELSE IF keyword. Put another IF inside the ELSE branch, or use CASE OF when you are matching single values.</p></details>
+        <details class="faq-item"><summary>Does a FOR loop include the last number? <span class="icon" aria-hidden="true"></span></summary><p>Yes. FOR Index &larr; 1 TO 10 runs for 1 through 10, and if both numbers are the same the loop runs once.</p></details>
+      </div>
+
+      <h2 id="sources">Sources</h2>
+      <ul class="post-sources"><li><a href="https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf" rel="noopener">Cambridge International: IGCSE Computer Science 0478 syllabus 2026 to 2028</a></li><li><a href="https://help.cambridgeinternational.org/hc/en-gb/articles/23007029318034-Will-my-students-be-given-credit-regardless-of-the-pseudocode-style-used-provided-it-is-consistent" rel="noopener">Cambridge help centre: pseudocode style in exams</a></li></ul>
+
+      <h2>Related reading</h2>
+      <ul class="post-sources"><li><a href="blog-igcse-computer-science-paper-2">IGCSE Computer Science Paper 2: how to revise it</a></li><li><a href="blog-python-loops-and-conditionals-practice">Python loops and conditionals: a practice routine</a></li><li><a href="courses">Computer science courses</a></li></ul>
+
+      <aside class="author-box">
+  <img src="headshot.jpg" alt="Syed Shahmikh Ali" width="72" height="72" loading="lazy">
+  <div>
+    <p class="author-name">About the author</p>
+    <p><a href="about">Syed Shahmikh Ali</a> is a Preply Super Tutor, in the top 10% of computer science tutors on Preply, Oxford University Press trained, with a mechatronics engineering background. He teaches AP CSP, AP CSA, IB CS, IGCSE CS, Python, Java, Security+ and CCNA one to one.</p>
+    <p class="post-note">Editorial note: this article is checked against the sources listed above. If you spot a mistake, tell me through the <a href="contact">contact page</a> and I will correct it.</p>
+  </div>
+</aside>
+    </div>
+  </article>
+
+  <section class="on-ink cta-band">
+    <div class="container">
+      <p class="eyebrow">Stuck on trace tables?</p>
+      <h2>Book a free call and we will trace one together</h2>
+      <a href="contact#booking" class="btn btn--gold">Book a Call</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col"><h4>Syed Shahmikh Ali</h4><p>Engineer turned educator — helping students, parents and career-changers with exam strategy, degree and career decisions, and tech skills.</p></div>
+      <div class="footer-col"><h4>Explore</h4><ul><li><a href="about">About</a></li><li><a href="courses">Courses</a></li><li><a href="pricing">Pricing</a></li><li><a href="resources">Resources</a></li><li><a href="blog">Blog</a></li></ul></div>
+      <div class="footer-col"><h4>Programs</h4><ul><li><a href="kids">Kids AI Program</a></li><li><a href="courses">Security+ &amp; CCNA</a></li><li><a href="courses">AP CSP, CSA &amp; IB CS</a></li><li><a href="career-guidance">Career Guidance</a></li></ul></div>
+      <div class="footer-col"><h4>Connect</h4><ul><li><a href="contact">Contact</a></li><li><a href="faq">FAQ</a></li><li><a href="testimonials">Testimonials</a></li><li><a class="social-link" href="https://www.youtube.com/channel/UCB7mB0eotW74qMWaU1fnaSA" data-network="youtube" rel="noopener" target="_blank">YouTube</a></li><li><a class="social-link" href="https://www.instagram.com/shahmikh.ali" data-network="instagram" rel="noopener" target="_blank">Instagram</a></li><li><a class="social-link" href="https://www.linkedin.com/in/syed-shahmikh-ali-6b962b201/" data-network="linkedin" rel="noopener" target="_blank">LinkedIn</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Syed Shahmikh Ali. All rights reserved. · <a href="privacy">Privacy</a> · <a href="terms">Terms</a></span><span>Teaching students across the US, UK &amp; Europe.</span></div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
