@@ -24,6 +24,7 @@
 - 2026-12-03: `security-plus-or-degree-cybersecurity` (Security+ or a degree for a first cybersecurity job?) - topic 6; BLS and CompTIA pages fetched OK; topic 2 still blocked (IB subject brief gives no criteria), topic 5 still lacks sourced guidance
 - 2026-12-08: `python-loops-and-conditionals-practice` (Python Loops and Conditionals: A Practice Routine) - topic 10; sources: Python tutorial (control flow) and language reference (compound statements), reached by search then fetch; code run on Python 3.13
 - 2026-12-10: `igcse-computer-science-pseudocode` (IGCSE Computer Science Pseudocode: Write and Trace It) - topic 11; sources: Cambridge 0478 syllabus 2026-2028 and Cambridge help centre pseudocode answer, reached by search then fetch; trace checked with a Python version
+- 2026-12-14: `ib-computer-science-internal-assessment` (IB Computer Science IA 2027: How to Choose a Project) - topic 2; sources: IB 2027 subject guide PDF, IB curriculum updates page and DP course page, reached by search then fetch. Note: the updates page has one sentence saying IA is 20% at both levels; its table and the guide say 30% at SL
 
 ## Skipped
 - IB CS internal assessment topic: ibo.org subject guide pages could not be fetched on 2026-10-29, so facts could not be verified. Keep in backlog; retry when the IB guide PDF loads.
@@ -37,8 +38,14 @@
 - 2026-12-10: topic 2 skipped again (IB subject brief loads but lists no internal assessment criteria or marks). Topics 5 and 9 unchanged from 2026-12-08. Topic 11 published instead.
 
 ## Backlog (use in order, verify every fact before writing)
-2. IB Computer Science internal assessment: how to choose a topic and what the criteria reward
 5. How many hours a week should a student spend on AP computer science? (parent guide; only sourced claims)
-9. AP CSP Explore performance task vs Create task: what each asks for (verify on College Board)
 12. Cisco Packet Tracer for CCNA: what to practise first (verify on Cisco Networking Academy)
 13. Study schedule for a student balancing AP computer science with other subjects (sourced claims only)
+14. Java for loops over arrays: the off-by-one errors and how to trace them (run all code; Oracle tutorial)
+15. Python functions for beginners: parameters and return values, with a practice routine (run all code; docs.python.org)
+16. AP CSA class writing (free-response): how to read the specification before coding (College Board course and exam description)
+17. IGCSE Computer Science validation and verification: which check to use and why (Cambridge 0478 syllabus)
+18. CCNA subnetting: a worked method and how to check your own answers (label examples; Cisco exam topics)
+19. Career guidance for parents: what a computer science student can build before applying to university (only sourced claims)
+
+(2026-12-14: removed topic 9, AP CSP Explore vs Create, because its premise looks out of date.)

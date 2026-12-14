@@ -1,0 +1,94 @@
+{
+  "slug": "ib-computer-science-internal-assessment",
+  "title": "IB Computer Science IA 2027: How to Choose a Project",
+  "h1": "IB Computer Science IA 2027: How to Choose a Project and What Earns Marks",
+  "description": "How to pick an IB Computer Science IA project for first assessment 2027, what the five criteria reward out of 30 marks, and a worked example to copy from.",
+  "eyebrow": "IB Computer Science",
+  "read_min": 6,
+  "card_summary": "The five IA criteria out of 30 marks, four questions to test a project idea, and a worked example of success criteria and tests.",
+  "lead": "Choose an IB Computer Science IA problem that interests you, needs real code to solve, and can be checked with measurable success criteria. For first assessment 2027 the IA is a computational solution marked out of 30, and 12 of those marks are for development.",
+  "takeaways": [
+    "The IA is worth 30% of the grade at SL and 20% at HL, with 35 recommended hours at both levels.",
+    "Development is worth 12 of the 30 marks. The other 18 come from specification, planning, system overview and evaluation.",
+    "Write success criteria you can test before you write code, because every IA criterion refers to them or to testing.",
+    "You submit documentation of up to 2,000 words, a video of up to five minutes and an appendix with the full source code."
+  ],
+  "sections": [
+    {
+      "id": "what",
+      "h2": "What is the IB Computer Science IA from 2027?",
+      "html": "<p>It is one piece of software you design, build, test and evaluate, for a problem you choose. The <a href=\"https://ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/computer-science-first-assessment-2027-guide-sbs.pdf\" rel=\"noopener\">IB computer science guide for first assessment 2027</a> calls it the computational solution. Your teacher marks it and the IB moderates it.</p>\n<div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th>Level</th><th>IA weighting</th><th>Marks</th><th>Recommended hours</th></tr></thead><tbody><tr><td>SL</td><td>30%</td><td>30</td><td>35</td></tr><tr><td>HL</td><td>20%</td><td>30</td><td>35</td></tr></tbody></table></div>\n<p>One warning if you go checking. A sentence on the IB's <a href=\"https://www.ibo.org/university-admission/latest-curriculum-updates/computer-science-updates/\" rel=\"noopener\">computer science updates page</a> says internal assessment is 20% at both levels, while the table on that page shows 30% for SL. The assessment outline in the guide also says 30% for SL, so that is the figure I use.</p>\n<p>Advice written for the older course may not match these criteria. Before you follow any IA guide, check that it describes 30 marks and the five criteria below.</p>"
+    },
+    {
+      "id": "criteria",
+      "h2": "What do the five criteria reward?",
+      "html": "<p>They reward a chain: a clear problem, a plan, a design, a working product and an honest judgement of it. Marks and suggested word counts below come from the <a href=\"https://ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/computer-science-first-assessment-2027-guide-sbs.pdf\" rel=\"noopener\">guide</a>. The right-hand column is my plain-English summary of the top band.</p>\n<div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th>Criterion</th><th>Marks</th><th>Words</th><th>To reach the top band</th></tr></thead><tbody><tr><td>A: Problem specification</td><td>4</td><td>about 300</td><td>Describe the problem through measurable requirements, state suitable success criteria and explain your choice of computational context</td></tr><tr><td>B: Planning</td><td>4</td><td>about 150</td><td>Break the problem into reasonable parts and plan for the success criteria</td></tr><tr><td>C: System overview</td><td>6</td><td>about 150</td><td>Give a complete system model, algorithms that make the product work and a testing strategy tied to the success criteria</td></tr><tr><td>D: Development</td><td>12</td><td>about 1,000</td><td>A fully working product, suitable techniques, choices you evaluate and testing you justify</td></tr><tr><td>E: Evaluation</td><td>4</td><td>about 400</td><td>Evaluate how far you met the success criteria and justify your improvements</td></tr></tbody></table></div>\n<p>The computational context is the area of computing you pick for the solution. A system model means diagrams of the parts and how they connect, including the user interface design.</p>\n<p>Note the verbs in D. The lower bands state or outline. The top band evaluates and justifies. Listing the techniques you used is not enough; say why each one suits this problem and what it costs you.</p>"
+    },
+    {
+      "id": "choose",
+      "h2": "How do you choose an IA topic?",
+      "html": "<p>Pick a problem you care about whose solution you have to code yourself and can test. The <a href=\"https://ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/computer-science-first-assessment-2027-guide-sbs.pdf\" rel=\"noopener\">guide</a> says the topic does not have to come from the syllabus themes, but the solution must be coded, complex enough for the course and show some innovation.</p>\n<p>Before you commit, I suggest putting each idea through four questions. This filter is mine, not the IB's.</p>\n<ol>\n<li><strong>Can you write five success criteria that are each pass or fail?</strong> If every one says easy, fast or user friendly with no number or test, the idea is still too vague.</li>\n<li><strong>Is there a decision or process in the middle?</strong> Matching, scheduling, ranking, searching or validating gives you an algorithm to explain. A set of pages that only stores and shows records gives you much less.</li>\n<li><strong>Can you build a rough version of the hardest part this week?</strong> Try it before you write 300 words about it.</li>\n<li><strong>Can you show it working in five minutes?</strong> The video has to demonstrate the full functionality and examples of your testing.</li>\n</ol>\n<p>Be careful with templates and builders. The guide rules out products such as existing templates with no evidence of modification, copied code, and drag-and-drop builder apps made without developing code.</p>\n<p>If other people are involved, get their consent before you start investigating. If you work from an existing system, you need written consent from its owner.</p>"
+    },
+    {
+      "id": "example",
+      "h2": "What does a testable success criterion look like?",
+      "html": "<p>It names an input or action and the result you expect, so anyone can check it. Here is an example I made up: a booking system for a school music room.</p>\n<div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th>Weak version</th><th>Testable success criterion</th><th>Test that proves it</th></tr></thead><tbody><tr><td>Stops double bookings</td><td>A booking that overlaps an existing one for the same room is rejected with a message</td><td>With 14:00 to 15:00 booked, try 14:30 to 15:30. It is rejected.</td></tr><tr><td>Handles times properly</td><td>A booking may start at the minute another ends</td><td>With 14:00 to 15:00 booked, try 15:00 to 16:00. It is accepted.</td></tr><tr><td>Deals with bad input</td><td>An end time at or before the start time is refused</td><td>Enter 16:00 to 15:00, then 16:00 to 16:00. Both are refused.</td></tr><tr><td>Finds free slots</td><td>Given a date and a length, the system lists every free start time on the quarter hour</td><td>Fill part of one day, work out the free starts by hand and compare.</td></tr></tbody></table></div>\n<p>The second row is the useful one. It forces you to decide what counts as an overlap before you code, and it gives you a boundary test for criterion C and something concrete to judge in criterion E. A table of test data and expected results like this is one way the <a href=\"https://ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/computer-science-first-assessment-2027-guide-sbs.pdf\" rel=\"noopener\">guide</a> says you can present a testing strategy.</p>\n<p>This example is an illustration, not a model answer, and four rows would not describe a whole project. Choose your own problem.</p>"
+    },
+    {
+      "id": "plan",
+      "h2": "How should you use the 35 hours?",
+      "html": "<p>Spend enough time on the specification and design that development has a clear target, then keep the evaluation from being squeezed. This split is my suggestion for a plan, not an IB rule.</p>\n<div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th>Stage</th><th>Hours</th><th>Finish with</th></tr></thead><tbody><tr><td>Choose and prototype the hardest part</td><td>5</td><td>One idea that passed the four questions</td></tr><tr><td>Criteria A and B</td><td>5</td><td>Success criteria and a dated plan</td></tr><tr><td>Criterion C</td><td>6</td><td>Diagrams, algorithms and a test table</td></tr><tr><td>Development, testing and notes</td><td>14</td><td>Working code and test evidence</td></tr><tr><td>Video and criterion E</td><td>5</td><td>A judgement against every success criterion</td></tr></tbody></table></div>\n<p>Keep a short note each time you make a design choice: what you picked, what you rejected and why. That note is much easier to turn into criterion D than your memory is a month later. When the code breaks, <a href=\"blog-debugging-java-error-messages.html\">reading the error message first</a> saves hours if you work in Java.</p>"
+    },
+    {
+      "id": "submit",
+      "h2": "What do you have to submit?",
+      "html": "<p>Three things: the documentation, a video and an appendix. These limits are from the <a href=\"https://ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/computer-science-first-assessment-2027-guide-sbs.pdf\" rel=\"noopener\">2027 guide</a>.</p>\n<ul>\n<li>One PDF of documentation with a section for each criterion, no more than 2,000 words. Code excerpts, comments and diagrams do not count. Put the word count on the first page.</li>\n<li>A video no longer than five minutes showing the full functionality and testing examples.</li>\n<li>One PDF appendix with the complete source code and the resources you referenced. Without it you cannot get full marks for criterion D.</li>\n</ul>\n<p>Your teacher can give advice on one draft but must not edit it, and the work has to be yours. Your school sets its own internal deadline, so ask for that date and plan backwards from it. If you want to talk through an idea or a test table, see my <a href=\"courses.html\">computer science courses</a> or <a href=\"contact.html#booking\">book a free call</a>. I can help you think it through, but I will not write any of your IA.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does my IB Computer Science IA have to use a topic from the syllabus?",
+      "a": "No. The 2027 guide lets you choose any computer science topic that interests you, as long as the solution is coded and complex enough for the course."
+    },
+    {
+      "q": "Which programming language should I use?",
+      "a": "The <a href=\"https://www.ibo.org/programmes/diploma-programme/curriculum/sciences/computer-science/\" rel=\"noopener\">IB course page</a> says there is no designated language, so ask what your teacher supports. Pick one you can already debug on your own."
+    },
+    {
+      "q": "Is the IA different for HL and SL?",
+      "a": "The marks and recommended hours are the same, at 30 marks and 35 hours. The weighting differs: 30% of the grade at SL and 20% at HL."
+    }
+  ],
+  "sources": [
+    {
+      "title": "IB: Computer science guide, first assessment 2027",
+      "url": "https://ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/computer-science-first-assessment-2027-guide-sbs.pdf"
+    },
+    {
+      "title": "IB: Computer science curriculum updates",
+      "url": "https://www.ibo.org/university-admission/latest-curriculum-updates/computer-science-updates/"
+    },
+    {
+      "title": "IB: Computer science in the Diploma Programme",
+      "url": "https://www.ibo.org/programmes/diploma-programme/curriculum/sciences/computer-science/"
+    }
+  ],
+  "related": [
+    {
+      "title": "Python or Java as a first language",
+      "href": "blog-python-or-java-first-language.html"
+    },
+    {
+      "title": "Debugging Java for beginners: read the error first",
+      "href": "blog-debugging-java-error-messages.html"
+    },
+    {
+      "title": "Computer science courses",
+      "href": "courses.html"
+    }
+  ],
+  "cta_eyebrow": "Not sure your idea will work?",
+  "cta_heading": "Book a free call and we will test it against the criteria",
+  "published": "2026-12-14",
+  "modified": "2026-12-14"
+}
