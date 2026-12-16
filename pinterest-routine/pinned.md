@@ -41,3 +41,15 @@ free-guide AI prompts (6 Nov)
   - 21 Dec py-diff (code diff) -> AP CS & IB -> blog-python-loops-and-conditionals-practice
   - 22 Dec kids-sticky (sticky-note board) -> Raising a Future Tech Kid -> /kids
   Next weekly run should start at 23 Dec. Ideas not yet used: podium/ranking, receipt/ticket stub, progress meter, terminal window, flashcard flip. Builder notes: scheduled-pins page showed 6 pins (10 to 15 Dec) at start; calendar popup day cells are at y=266 (14-20) and y=306 (21-27); open the calendar via the icon, typing the date does not work.
+
+- 2026-12-16: weekly run scheduled 7 new pins (all with alt text, 12:00 PKT, 7 new styles in pin-styles/mk5.py; one per day). Scheduled list checked after: 14 pins, 16 to 29 Dec, no gaps.
+  - 23 Dec pseudo-marked (red-pen marked exam paper) -> AP CS & IB -> blog-igcse-computer-science-pseudocode
+  - 24 Dec ia-receipt (till receipt) -> AP CS & IB -> blog-ib-computer-science-internal-assessment
+  - 25 Dec paper-loop (cycle diagram) -> Study & Productivity -> blog-past-papers-method
+  - 26 Dec guide-folders (folder tabs) -> Study & Productivity -> /free-guide
+  - 27 Dec study-meters (rating bars) -> Study & Productivity -> blog-subject-or-study-habits
+  - 28 Dec lang-signpost (signpost) -> AP CS & IB -> blog-python-or-java-first-language
+  - 29 Dec secplus-gantt (Gantt chart) -> Cybersecurity Career Roadmap -> blog-security-plus-sy0-701-study-plan
+  Next weekly run should start at 30 Dec. Ideas not yet used: podium/ranking, progress ring, terminal window, flashcard flip, chat thread, 2x2 matrix.
+  Builder notes: Study & Productivity board needs a scroll inside the board dropdown; set the link with form_input (typing after a click can miss the field); wait about 10 seconds for "Pin Scheduled" before leaving the page.
+  Analytics, 15 Nov to 15 Dec: 505 impressions, 4 engagements, 0 outbound clicks, 0 saves.
