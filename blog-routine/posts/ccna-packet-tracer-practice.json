@@ -1,0 +1,84 @@
+{
+  "slug": "ccna-packet-tracer-practice",
+  "title": "Packet Tracer for CCNA: What to Practise First",
+  "h1": "Cisco Packet Tracer for CCNA: What to Practise First",
+  "description": "Practise addressing, VLANs, static routes, OSPF, then ACLs and NAT in Cisco Packet Tracer. A five lab order for CCNA v1.1 and v2.0, with faults to fix.",
+  "eyebrow": "Cisco CCNA",
+  "read_min": 6,
+  "card_summary": "Five Packet Tracer labs in the order to do them, with a worked addressing plan and faults to break and fix before either CCNA version.",
+  "lead": "Practise IP addressing first, then VLANs and trunks, then static routes, then OSPF, and finish with ACLs and NAT. Each lab builds on the one before, and all of these areas appear in both CCNA v1.1 and v2.0, so the work counts whichever version you sit.",
+  "takeaways": [
+    "Build one small network and keep extending it instead of starting a new file for every topic.",
+    "Start with addressing and subnetting, because a wrong mask can make every later lab look broken.",
+    "Finish each lab by breaking it on purpose and finding the fault with show commands and ping.",
+    "Cisco says 2 February 2027 is the last day to test for v1.1 and v2.0 starts on 3 February 2027.",
+    "Check the topic list for your version and mark anything you have not been able to practise in the simulator."
+  ],
+  "sections": [
+    {
+      "id": "order",
+      "h2": "What should you practise first in Packet Tracer?",
+      "html": "<p>Start with addressing on a tiny network: two PCs, one switch and one router. Then grow that same file in five stages. The order below is my recommendation as a tutor, not an official Cisco sequence. The topic numbers come from Cisco's <a href=\"https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301-CCNA-v1.1.pdf\" rel=\"noopener\">v1.1 exam topics</a> and <a href=\"https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf\" rel=\"noopener\">v2.0 exam topics</a>.</p>\n<div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th>Lab</th><th>What you build</th><th>v1.1 topics</th><th>v2.0 topics</th></tr></thead><tbody><tr><th>1</th><td>Addressing and subnetting</td><td>1.6, 1.8</td><td>1.3, 1.4</td></tr><tr><th>2</th><td>VLANs and trunks</td><td>2.1, 2.2</td><td>2.1, 2.2</td></tr><tr><th>3</th><td>Static routes</td><td>3.3</td><td>3.2</td></tr><tr><th>4</th><td>Single area OSPF</td><td>3.4</td><td>3.3</td></tr><tr><th>5</th><td>ACLs and NAT</td><td>5.6, 4.1</td><td>4.6, 4.3</td></tr></tbody></table></div>\n<p>Spanning tree, EtherChannel and Layer 2 security matter too. I would add them to the switches after lab 2 works, not before.</p>"
+    },
+    {
+      "id": "get",
+      "h2": "Is Packet Tracer free, and where do you start?",
+      "html": "<p>Yes, Cisco Networking Academy describes it as a free simulation tool. Its <a href=\"https://www.netacad.com/learning-collections/cisco-packet-tracer?courseLang=en-US\" rel=\"noopener\">Packet Tracer page</a> presents it as a way to practise without physical hardware, and there is a free beginner course called <a href=\"https://www.netacad.com/courses/getting-started-cisco-packet-tracer?courseLang=en-US\" rel=\"noopener\">Getting Started with Cisco Packet Tracer</a>.</p>\n<p>If you have never opened it, take the beginner course so you can place devices, cable them and open the command line. Then stop collecting courses and start building.</p>"
+    },
+    {
+      "id": "addressing",
+      "h2": "What does a good first addressing lab look like?",
+      "html": "<p>Write the address plan on paper before you touch a device, then make the network match it. Here is an example that splits part of <code>192.168.10.0/24</code> into smaller blocks. The mask for /26 is <code>255.255.255.192</code>.</p>\n<div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th>Use</th><th>Subnet</th><th>Usable hosts</th><th>Broadcast</th></tr></thead><tbody><tr><th>LAN A</th><td>192.168.10.0/26</td><td>.1 to .62</td><td>.63</td></tr><tr><th>LAN B</th><td>192.168.10.64/26</td><td>.65 to .126</td><td>.127</td></tr><tr><th>Router link</th><td>192.168.10.128/30</td><td>.129 and .130</td><td>.131</td></tr></tbody></table></div>\n<p>Before configuring anything, answer this: can a PC at <code>192.168.10.70/26</code> reach <code>192.168.10.62</code> without a router? No. The PC is in the .64 block and .62 is in the .0 block, so the traffic has to go to the default gateway.</p>\n<p>Give the router the first usable address in each LAN, set the PCs, then ping the gateway before you ping anything further away. Run <code>show ip interface brief</code> on the router and check that each interface you use is up. Once IPv4 works, repeat the lab with IPv6 addresses.</p>"
+    },
+    {
+      "id": "vlans",
+      "h2": "How should you practise VLANs and trunks?",
+      "html": "<p>Use two switches, two VLANs and one PC from each VLAN on each switch. Your goal is for PCs in the same VLAN to reach each other across the trunk, while PCs in different VLANs cannot until you add routing.</p>\n<ol>\n<li>Create the VLANs and assign the access ports.</li>\n<li>Configure the link between the switches as a trunk.</li>\n<li>Check your work with <code>show vlan brief</code> and <code>show interfaces trunk</code>.</li>\n<li>Ping within a VLAN, then across VLANs, and say what you expect before each ping.</li>\n<li>Give each VLAN its own subnet and gateway, add routing with a router or a switch virtual interface, and ping again.</li>\n</ol>\n<p>Then add a second link between the switches. Watch what spanning tree does with it, and later bundle the two links into an EtherChannel.</p>"
+    },
+    {
+      "id": "routing",
+      "h2": "Why do static routes come before OSPF?",
+      "html": "<p>Static routes make you say where each packet goes, so you learn to read the routing table before a protocol fills it for you. Connect two or three routers, each with its own LAN, and add the routes by hand. Read <code>show ip route</code> on every router, not only the one you just typed on.</p>\n<p>A common trap is configuring the way there and forgetting the way back. The ping fails even though the first router looks correct, because the reply has no route home.</p>\n<p>When that works, save a copy of the file, remove the static routes and configure single area OSPF. Use <code>show ip ospf neighbor</code> to confirm that the routers have formed adjacencies, then check which routes OSPF added. For v2.0, repeat it with OSPFv3 for IPv6.</p>"
+    },
+    {
+      "id": "faults",
+      "h2": "Which faults should you break and fix?",
+      "html": "<p>Introduce one fault, predict which ping will fail, then find it using show commands and ping. v2.0 uses the verb \"Troubleshoot\" for several topics, including IPv4 subnetting and static routing, so this habit fits the exam as well as real work.</p>\n<div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th>Fault to add</th><th>Where to look</th></tr></thead><tbody><tr><th>Wrong gateway on a PC</th><td>The PC's IP settings, against your address plan</td></tr><tr><th>Access port in the wrong VLAN</th><td><code>show vlan brief</code></td></tr><tr><th>VLAN left off the trunk</th><td><code>show interfaces trunk</code></td></tr><tr><th>Router interface shut down</th><td><code>show ip interface brief</code></td></tr><tr><th>Missing return route</th><td><code>show ip route</code> on the far router</td></tr><tr><th>Wrong OSPF area on one link</th><td><code>show ip ospf neighbor</code>, then the OSPF settings on both ends</td></tr><tr><th>ACL lines in the wrong order</th><td><code>show access-lists</code></td></tr></tbody></table></div>\n<p>For the ACL lab, remember that there is an implicit deny at the end of the list. If an applied list contains only deny lines, it permits nothing. Ask a friend to add the fault when you can, because a mistake you chose yourself is much easier to find.</p>"
+    },
+    {
+      "id": "version",
+      "h2": "Should your labs target v1.1 or v2.0?",
+      "html": "<p>It depends on your exam date. Cisco's <a href=\"https://blogs.cisco.com/learning/stay-on-track-get-certified-before-the-ccna-refresh\" rel=\"noopener\">blog on the CCNA refresh</a> says the last day to test for v1.1 is 2 February 2027, and v2.0 goes live on 3 February 2027. As of 17 December 2026, that is under seven weeks away.</p>\n<ul>\n<li><strong>Testing by 2 February:</strong> follow the v1.1 list. After the five labs, add DHCP, NTP, Layer 2 security and the wireless GUI topic, and leave time to study the automation domain.</li>\n<li><strong>Testing from 3 February:</strong> follow the v2.0 list. Give extra time to troubleshooting, Rapid PVST+ configuration, OSPFv3 and the AI and network operations topics.</li>\n</ul>\n<p>I would not assume a simulator covers every line of either list. Print your list, tick each topic you have configured or diagnosed yourself, and plan another way to study the rest.</p>\n<p>For the full domain breakdown, read <a href=\"blog-ccna-200-301-exam-guide.html\">what is on the CCNA 200-301 exam</a>. If you are still choosing a certificate, compare <a href=\"blog-network-plus-vs-security-plus-vs-ccna.html\">Network+, Security+ and CCNA</a>. I also teach <a href=\"courses.html\">CCNA one to one</a>, and you can <a href=\"contact.html#booking\">book a free call</a> to go through your lab plan.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Packet Tracer enough to pass the CCNA?",
+      "a": "I would not rely on it alone. Use it for configuration and troubleshooting practice, then check the exam topic list and study anything you could not reproduce, including the concept and description topics."
+    },
+    {
+      "q": "Should I memorise commands before starting the labs?",
+      "a": "No. Keep your notes open the first time, then rebuild the same lab the next day without them and note which commands you had to look up."
+    },
+    {
+      "q": "How big should my practice network be?",
+      "a": "Start with one router, one switch and two PCs. Add a device only when the next topic needs it, so you can still find a fault quickly."
+    }
+  ],
+  "sources": [
+    {"title": "Cisco: CCNA 200-301 v1.1 exam topics", "url": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301-CCNA-v1.1.pdf"},
+    {"title": "Cisco: CCNA 200-301 v2.0 exam topics", "url": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf"},
+    {"title": "Cisco blog: Stay on track, get certified before the CCNA refresh", "url": "https://blogs.cisco.com/learning/stay-on-track-get-certified-before-the-ccna-refresh"},
+    {"title": "Cisco Networking Academy: Cisco Packet Tracer", "url": "https://www.netacad.com/learning-collections/cisco-packet-tracer?courseLang=en-US"},
+    {"title": "Cisco Networking Academy: Getting Started with Cisco Packet Tracer", "url": "https://www.netacad.com/courses/getting-started-cisco-packet-tracer?courseLang=en-US"}
+  ],
+  "related": [
+    {"title": "CCNA 200-301: what is on the exam and how to practise", "href": "blog-ccna-200-301-exam-guide.html"},
+    {"title": "Network+ vs Security+ vs CCNA: which to take first", "href": "blog-network-plus-vs-security-plus-vs-ccna.html"},
+    {"title": "Security+ and CCNA lessons", "href": "courses.html"}
+  ],
+  "cta_eyebrow": "Stuck on a lab?",
+  "cta_heading": "Book a free call and we will troubleshoot it together",
+  "published": "2026-12-17",
+  "modified": "2026-12-17"
+}
