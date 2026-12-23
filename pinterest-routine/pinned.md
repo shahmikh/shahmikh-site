@@ -53,3 +53,14 @@ free-guide AI prompts (6 Nov)
   Next weekly run should start at 30 Dec. Ideas not yet used: podium/ranking, progress ring, terminal window, flashcard flip, chat thread, 2x2 matrix.
   Builder notes: Study & Productivity board needs a scroll inside the board dropdown; set the link with form_input (typing after a click can miss the field); wait about 10 seconds for "Pin Scheduled" before leaving the page.
   Analytics, 15 Nov to 15 Dec: 505 impressions, 4 engagements, 0 outbound clicks, 0 saves.
+
+- 2026-12-23: weekly run scheduled 7 new pins (all with alt text, 12:00 PKT, 7 new styles in pin-styles/mk6.py; one per day). Scheduled list before the run: 7 pins, 23 to 29 Dec.
+  - 30 Dec pt-terminal (terminal window) -> Cybersecurity Career Roadmap -> blog-ccna-packet-tracer-practice
+  - 31 Dec array-flashcards (flashcard Q and A) -> AP CS & IB -> blog-ap-csa-arraylist-vs-array
+  - 1 Jan java-chat (chat thread) -> AP CS & IB -> blog-debugging-java-error-messages
+  - 2 Jan soc-quadrant (2x2 matrix) -> Cybersecurity Career Roadmap -> blog-soc-analyst-vs-cloud-security-engineer
+  - 3 Jan java-blueprint (blueprint class diagram) -> AP CS & IB -> blog-java-oop-classes-inheritance-polymorphism
+  - 4 Jan exam-board (departure board) -> Cybersecurity Career Roadmap -> blog-security-plus-or-degree-cybersecurity
+  - 5 Jan csp-scorecard (score sheet) -> AP CS & IB -> blog-ap-csp-create-task
+  Next weekly run should start at 6 Jan. Ideas not yet used: podium/ranking, progress ring, polaroid/ID card, stopwatch, browser tab bar.
+  Builder notes: title of about 26 characters or less fits on one line and moves the alt text button to y=492 and description to y=400 (two-line titles: 535 and 443); screenshot before typing alt text. For months after Dec click the calendar arrow at (884,86). Typing without focus can land in the link field, so check it.
