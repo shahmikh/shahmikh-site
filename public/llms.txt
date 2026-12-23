@@ -23,6 +23,7 @@
 - [Kids AI & Computer Science Program](https://shahmikh.com/kids): live small-group and 1:1 AI classes for ages 10 to 14, with a weekly project; waitlist open
 - [Pricing](https://shahmikh.com/pricing)
 - [Career guidance](https://shahmikh.com/career-guidance)
+- [AI for tutors and small teams](https://shahmikh.com/ai-for-teams): one weekly task automated with AI plus training, from $150; team workshops $200
 - [Free guide: Study Smarter with AI, 25 prompts](https://shahmikh.com/free-guide)
 - [Contact](https://shahmikh.com/contact)
 

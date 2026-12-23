@@ -25,6 +25,7 @@ Sessions are live 1:1 video lessons for students in the US, UK and Europe. The o
 - Honest tone: no grade or job guarantees, no outcome promises.
 - Pricing ranges on the current site are placeholders and unconfirmed. Do not show prices as fact.
 - Unverified, do not state as fact: "AWS Cloud Engineer", "97 reviews", "4,500+ hours taught", "9 tracks".
+- The /ai-for-teams page is a second offer, for tutors, academies and small teams. Its prices ($150 pilot, $350 project, $200 workshop, $75 a month support) are the owner's real prices. The pilot price is for the first two clients only: remove that card once two are sold.
 - Social links (YouTube, Instagram) stay hidden until real URLs exist.
 
 ## Brand Commitments
