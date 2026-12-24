@@ -1,0 +1,91 @@
+{
+  "slug": "java-for-loops-arrays-off-by-one",
+  "title": "Java For Loops Over Arrays: Fix Off-by-One Errors",
+  "h1": "Java For Loops Over Arrays: Where Off-by-One Errors Come From and How to Trace Them",
+  "description": "Learn how to write Java for loops over arrays without off-by-one errors: the three loop parts, when enhanced for fails, and a trace table you can use.",
+  "eyebrow": "Java",
+  "read_min": 6,
+  "card_summary": "Why Java array loops go one step too far, when the enhanced for loop cannot help, and a trace table routine, with every example compiled and run.",
+  "lead": "An off-by-one error in a Java array loop almost always comes from the loop condition: the valid indexes run from 0 to length - 1, so the condition should be i &lt; length, not i &lt;= length. To catch the mistake before you run the code, trace the first and last pass of the loop on paper, including what happens on an empty array.",
+  "takeaways": [
+    "For an array of length n, valid indexes are 0 to n - 1. A loop that visits every element uses i = 0 and i &lt; arr.length.",
+    "Reading arr[i + 1] inside the loop means the last pass goes past the end, so the condition must be i &lt; arr.length - 1.",
+    "The enhanced for loop is good for reading every element, but it gives you a copy of each value, so it cannot change an int array.",
+    "Trace only three passes by hand: the first, the last and the one that should not happen. Add the empty array as a fourth check.",
+    "Java reports the mistake as ArrayIndexOutOfBoundsException, and the message names the bad index and the array length."
+  ],
+  "sections": [
+    {
+      "id": "why-off-by-one",
+      "h2": "Why do Java array loops go one step too far?",
+      "html": "<p>Because the first index is 0, so an array with 4 elements has indexes 0, 1, 2 and 3, and index 4 does not exist. A condition of <code>i &lt;= arr.length</code> allows that fourth index, and Java stops the program when it gets there. The class documentation describes the exception as one \"thrown to indicate that an array has been accessed with an illegal index\" (<a href=\"https://cr.openjdk.org/~iris/se/10/latestSpec/api/java/lang/ArrayIndexOutOfBoundsException.html\" rel=\"noopener\">Java SE 10 API: ArrayIndexOutOfBoundsException</a>).</p>\n<p>I compiled and ran the example below on Java 21. The scores are made-up numbers for the example, and the loop is wrong on purpose:</p>\n<pre><code>int[] scores = {82, 95, 100, 74};\nfor (int i = 0; i &lt;= scores.length; i++) {\n    System.out.println(i + \" -&gt; \" + scores[i]);\n}</code></pre>\n<p>The output was the four lines <code>0 -&gt; 82</code>, <code>1 -&gt; 95</code>, <code>2 -&gt; 100</code> and <code>3 -&gt; 74</code>, then the exception with the message <code>Index 4 out of bounds for length 4</code>. That message is useful: it names the bad index and the length, so you know the loop ran exactly one pass too many. Message wording can differ between Java versions. For more on reading these messages, see <a href=\"blog-debugging-java-error-messages.html\" rel=\"noopener\">Debugging Java for beginners</a>.</p>"
+    },
+    {
+      "id": "three-parts",
+      "h2": "What are the three parts of a for loop, and which one causes the bug?",
+      "html": "<p>The three parts are initialization, termination and increment, and the termination test is where almost every off-by-one error lives. The <a href=\"https://docs.oracle.com/javase/tutorial/java/nutsandbolts/for.html\" rel=\"noopener\">Oracle Java tutorial on the for statement</a> says the initialization expression is \"executed once, as the loop begins,\" the loop ends when the termination expression is false, and the increment expression runs \"after each iteration through the loop.\"</p>\n<p>For an array, a standard loop that visits everything looks like this:</p>\n<pre><code>int sum = 0;\nfor (int i = 0; i &lt; scores.length; i++) {\n    sum += scores[i];\n}</code></pre>\n<p>Read the condition as a question asked before every pass: is <code>i</code> still a valid index? Once <code>i</code> equals <code>scores.length</code>, the answer is no and the loop stops. Two quick habits help. Use <code>&lt;</code> with <code>length</code>, never <code>&lt;=</code>. And note that <code>length</code> on an array has no parentheses, unlike <code>length()</code> on a String.</p>"
+    },
+    {
+      "id": "i-plus-one",
+      "h2": "Why does comparing arr[i + 1] break the loop?",
+      "html": "<p>Because on the last pass, <code>i + 1</code> is one past the end. Any loop that looks at a neighbour needs to stop one pass earlier. Here is a small example: count how many times a value is bigger than the one before it, in the array <code>{3, 5, 4, 9}</code>.</p>\n<pre><code>int[] a = {3, 5, 4, 9};\nint rises = 0;\nfor (int i = 0; i &lt; a.length - 1; i++) {\n    if (a[i + 1] &gt; a[i]) rises++;\n}\n// rises is 2</code></pre>\n<p>That printed <code>rises = 2</code> when I ran it (3 to 5 is a rise, 5 to 4 is not, 4 to 9 is). When I changed the condition to <code>i &lt; a.length</code>, the program stopped with <code>Index 4 out of bounds for length 4</code>, because the last pass tried to read <code>a[4]</code>. The rule: if the body reads <code>arr[i + 1]</code>, the condition becomes <code>i &lt; arr.length - 1</code>. If it reads <code>arr[i - 1]</code>, start <code>i</code> at 1 instead of 0.</p>"
+    },
+    {
+      "id": "enhanced-for",
+      "h2": "When should you use the enhanced for loop instead?",
+      "html": "<p>Use it whenever you only need to read every element once, because it removes the index and with it the chance of an off-by-one error. The Oracle tutorial says the enhanced form is \"designed for iteration through Collections and arrays\" and recommends it \"instead of the general form whenever possible.\"</p>\n<pre><code>int total = 0;\nfor (int s : scores) {\n    total += s;\n}</code></pre>\n<p>It has two limits that matter in practice. First, you have no index, so you cannot compare neighbours or print positions. Second, the variable is a copy of the element. In my test I wrote <code>s = s + 10;</code> inside an enhanced loop over <code>{72, 85, 90, 64}</code> and printed the array afterwards: it was still <code>[72, 85, 90, 64]</code>. A standard loop with <code>scores[i] = scores[i] + 10;</code> changed it to <code>[82, 95, 100, 74]</code>. So the choice is simple. Read only, use enhanced for. Change values, compare neighbours or need the position, use an index loop. The same split appears for lists in <a href=\"blog-ap-csa-arraylist-vs-array.html\" rel=\"noopener\">ArrayList versus array</a>.</p>"
+    },
+    {
+      "id": "trace-table",
+      "h2": "How do you trace a loop by hand to catch the bug?",
+      "html": "<p>Write a small table with one row per pass and check only the passes that can go wrong. For the <code>rises</code> loop above with the corrected condition, the table looks like this:</p>\n<table>\n<thead><tr><th>Pass</th><th>i</th><th>i &lt; a.length - 1 ?</th><th>Compares</th><th>rises after</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>0</td><td>0 &lt; 3, true</td><td>a[1] = 5 and a[0] = 3</td><td>1</td></tr>\n<tr><td>2</td><td>1</td><td>1 &lt; 3, true</td><td>a[2] = 4 and a[1] = 5</td><td>1</td></tr>\n<tr><td>3</td><td>2</td><td>2 &lt; 3, true</td><td>a[3] = 9 and a[2] = 4</td><td>2</td></tr>\n<tr><td>stop</td><td>3</td><td>3 &lt; 3, false</td><td>none</td><td>2</td></tr>\n</tbody>\n</table>\n<p>The method I teach is to check three rows and one extra case:</p>\n<ol>\n<li>The first pass: is the starting index valid, and is anything read before it (<code>arr[i - 1]</code>)?</li>\n<li>The last pass: what is the largest index the body touches, including <code>i + 1</code>?</li>\n<li>The pass that should not happen: write the condition with the first invalid value of <code>i</code> and confirm it is false.</li>\n<li>The empty array: with length 0, a correct loop never runs. In my test, summing an empty array gave 0 and no error.</li>\n</ol>\n<p>This takes a minute and replaces guessing. It is also the habit that pays off on the AP CSA free-response section, where you cannot run your code.</p>"
+    },
+    {
+      "id": "practice",
+      "h2": "What is a good practice routine for array loops?",
+      "html": "<p>Do four short tasks, predicting the output on paper before running each one. I would take them in this order:</p>\n<ol>\n<li>Sum an array with a standard loop, then again with an enhanced loop, and confirm both give the same total.</li>\n<li>Print an array backwards. The loop starts at <code>a.length - 1</code>, uses <code>i &gt;= 0</code> and decrements. For <code>{3, 5, 4, 9}</code> it printed <code>9 4 5 3</code>.</li>\n<li>Reverse an array in place by swapping <code>r[i]</code> with <code>r[r.length - 1 - i]</code> while <code>i &lt; r.length / 2</code>. For <code>{1, 2, 3, 4, 5}</code> the result was <code>[5, 4, 3, 2, 1]</code>, and the middle element stays put.</li>\n<li>Count the rises as above, then deliberately break the condition and read the error message.</li>\n</ol>\n<p>After each task, try an empty array and a one-element array. If you want someone to check your trace tables as you go, my <a href=\"courses.html\" rel=\"noopener\">computer science courses</a> cover AP CSA and Java, and you can <a href=\"contact.html#booking\" rel=\"noopener\">book a free call</a> to talk through where you are stuck.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between length and length() in Java?",
+      "a": "Arrays have a length field written without parentheses, as in scores.length. A String has a length() method, as in name.length(). Mixing them up is a compile error, not a runtime one, so the compiler will point it out."
+    },
+    {
+      "q": "Can I use an enhanced for loop to change the values in an array?",
+      "a": "Not for an int array. The loop variable holds a copy of each element, so changing it leaves the array alone, which I confirmed by running it. Use a standard loop with scores[i] = ... when you need to change values."
+    },
+    {
+      "q": "Why do I get an error only for some inputs?",
+      "a": "A loop may work for most arrays and fail on an edge case such as an empty array or one element. That is why the trace routine checks the first pass, the last pass and the empty array every time, not just the typical case."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Java Tutorials (Oracle): The for Statement",
+      "url": "https://docs.oracle.com/javase/tutorial/java/nutsandbolts/for.html"
+    },
+    {
+      "title": "Java SE 10 API: ArrayIndexOutOfBoundsException",
+      "url": "https://cr.openjdk.org/~iris/se/10/latestSpec/api/java/lang/ArrayIndexOutOfBoundsException.html"
+    }
+  ],
+  "related": [
+    {
+      "title": "Debugging Java for beginners: read the error first",
+      "href": "blog-debugging-java-error-messages.html"
+    },
+    {
+      "title": "AP CSA ArrayList vs array: which to use and FRQ 3",
+      "href": "blog-ap-csa-arraylist-vs-array.html"
+    },
+    {
+      "title": "AP CSP, AP CSA and IB CS tutoring",
+      "href": "courses.html"
+    }
+  ],
+  "cta_eyebrow": "Stuck on Java loops?",
+  "cta_heading": "Book a free call and we will trace your code together",
+  "published": "2026-12-24",
+  "modified": "2026-12-24"
+}

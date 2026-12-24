@@ -43,7 +43,7 @@
     {
       "id": "enhanced",
       "h2": "Can you remove inside an enhanced for loop?",
-      "html": "<p>No. The course description says that changing the size of the list during an enhanced for traversal can cause a <code>ConcurrentModificationException</code>, so elements should not be added or removed in that loop. Use an enhanced for loop when you only read values, and a standard for loop with an index when you add, remove or set elements.</p>\n<p>If you are also revising the other array-based question, my post on <a href=\"blog-ap-csa-recursion-2d-arrays.html\">AP CSA recursion and 2D arrays</a> covers Question 4 and tracing recursive code.</p>"
+      "html": "<p>No. The course description says that changing the size of the list during an enhanced for traversal can cause a <code>ConcurrentModificationException</code>, so elements should not be added or removed in that loop. Use an enhanced for loop when you only read values, and a standard for loop with an index when you add, remove or set elements. For the index mistakes that standard loops invite, see <a href=\"blog-java-for-loops-arrays-off-by-one.html\" rel=\"noopener\">Java for loops over arrays and off-by-one errors</a>.</p>\n<p>If you are also revising the other array-based question, my post on <a href=\"blog-ap-csa-recursion-2d-arrays.html\">AP CSA recursion and 2D arrays</a> covers Question 4 and tracing recursive code.</p>"
     },
     {
       "id": "routine",

@@ -241,7 +241,7 @@ while (i &lt; words.size())
 <p>You can also write <code>i--</code> after a removal inside a for loop, which does the same job but is easier to forget. Pick one pattern and use it every time, so you do not have to think about it on exam day.</p>
 
       <h2 id="enhanced">Can you remove inside an enhanced for loop?</h2>
-      <p>No. The course description says that changing the size of the list during an enhanced for traversal can cause a <code>ConcurrentModificationException</code>, so elements should not be added or removed in that loop. Use an enhanced for loop when you only read values, and a standard for loop with an index when you add, remove or set elements.</p>
+      <p>No. The course description says that changing the size of the list during an enhanced for traversal can cause a <code>ConcurrentModificationException</code>, so elements should not be added or removed in that loop. Use an enhanced for loop when you only read values, and a standard for loop with an index when you add, remove or set elements. For the index mistakes that standard loops invite, see <a href="blog-java-for-loops-arrays-off-by-one" rel="noopener">Java for loops over arrays and off-by-one errors</a>.</p>
 <p>If you are also revising the other array-based question, my post on <a href="blog-ap-csa-recursion-2d-arrays">AP CSA recursion and 2D arrays</a> covers Question 4 and tracing recursive code.</p>
 
       <h2 id="routine">How should you practise Question 3?</h2>

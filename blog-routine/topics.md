@@ -26,6 +26,7 @@
 - 2026-12-10: `igcse-computer-science-pseudocode` (IGCSE Computer Science Pseudocode: Write and Trace It) - topic 11; sources: Cambridge 0478 syllabus 2026-2028 and Cambridge help centre pseudocode answer, reached by search then fetch; trace checked with a Python version
 - 2026-12-14: `ib-computer-science-internal-assessment` (IB Computer Science IA 2027: How to Choose a Project) - topic 2; sources: IB 2027 subject guide PDF, IB curriculum updates page and DP course page, reached by search then fetch. Note: the updates page has one sentence saying IA is 20% at both levels; its table and the guide say 30% at SL
 - 2026-12-17: `ccna-packet-tracer-practice` (Packet Tracer for CCNA: What to Practise First) - topic 12; sources: Cisco v1.1 and v2.0 exam topics PDFs, Cisco blog on the refresh, Networking Academy Packet Tracer pages, reached by search then fetch. CLI commands were not run (no Packet Tracer in this environment). One link added in ccna-200-301-exam-guide
+- 2026-12-24: `java-for-loops-arrays-off-by-one` (Java For Loops Over Arrays: Fix Off-by-One Errors) - topic 14; sources: Oracle Java tutorial (for statement) and Java SE 10 ArrayIndexOutOfBoundsException API page, both reached by search then fetch; all code compiled and run on Java 21. One link added in ap-csa-arraylist-vs-array
 
 ## Skipped
 - IB CS internal assessment topic: ibo.org subject guide pages could not be fetched on 2026-10-29, so facts could not be verified. Keep in backlog; retry when the IB guide PDF loads.
@@ -38,10 +39,12 @@
 - 2026-12-08: topic 2 skipped again (ibo.org 2027 guide PDF returned a client error). Topic 5 still has no sourced hours guidance. Topic 9 not attempted: its premise (an AP CSP Explore task alongside Create) looks out of date and should be replaced. Topic 10 published instead.
 - 2026-12-10: topic 2 skipped again (IB subject brief loads but lists no internal assessment criteria or marks). Topics 5 and 9 unchanged from 2026-12-08. Topic 11 published instead.
 
+- 2026-12-24: topic 13 (study schedule for AP computer science alongside other subjects) skipped, no College Board or other sourced guidance found to cite; same gap as topic 5. Topic 14 published instead.
+
 - 2026-12-17: topic 5 (weekly hours for AP computer science) skipped again, a search found no College Board guidance; removed from the backlog. Topic 12 published instead.
 
 ## Backlog (use in order, verify every fact before writing)
-13. Study schedule for a student balancing AP computer science with other subjects (sourced claims only)
+13. (skipped 2026-12-24, no sourced guidance) Study schedule for a student balancing AP computer science with other subjects (sourced claims only)
 14. Java for loops over arrays: the off-by-one errors and how to trace them (run all code; Oracle tutorial)
 15. Python functions for beginners: parameters and return values, with a practice routine (run all code; docs.python.org)
 16. AP CSA class writing (free-response): how to read the specification before coding (College Board course and exam description)

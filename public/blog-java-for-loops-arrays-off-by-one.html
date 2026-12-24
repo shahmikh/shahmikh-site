@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Java For Loops Over Arrays: Fix Off-by-One Errors</title>
+<meta name="description" content="Learn how to write Java for loops over arrays without off-by-one errors: the three loop parts, when enhanced for fails, and a trace table you can use.">
+<meta name="theme-color" content="#0B1B33">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://shahmikh.com/blog-java-for-loops-arrays-off-by-one">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Java For Loops Over Arrays: Fix Off-by-One Errors">
+<meta property="og:description" content="Learn how to write Java for loops over arrays without off-by-one errors: the three loop parts, when enhanced for fails, and a trace table you can use.">
+<meta property="og:url" content="https://shahmikh.com/blog-java-for-loops-arrays-off-by-one">
+<meta property="og:image" content="https://shahmikh.com/headshot.jpg">
+<meta property="article:published_time" content="2026-12-24">
+<meta property="article:modified_time" content="2026-12-24">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Java For Loops Over Arrays: Fix Off-by-One Errors">
+<meta name="twitter:description" content="Learn how to write Java for loops over arrays without off-by-one errors: the three loop parts, when enhanced for fails, and a trace table you can use.">
+<meta name="twitter:image" content="https://shahmikh.com/headshot.jpg">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="pages.css">
+<link rel="stylesheet" href="theme.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://shahmikh.com/about#person",
+      "name": "Syed Shahmikh Ali",
+      "url": "https://shahmikh.com/about",
+      "image": "https://shahmikh.com/headshot.jpg",
+      "jobTitle": "Tutor and career mentor",
+      "knowsAbout": [
+        "AP Computer Science A",
+        "AP Computer Science Principles",
+        "IB Computer Science",
+        "Java",
+        "Python",
+        "CompTIA Security+",
+        "Cisco CCNA"
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Java For Loops Over Arrays: Fix Off-by-One Errors",
+      "description": "Learn how to write Java for loops over arrays without off-by-one errors: the three loop parts, when enhanced for fails, and a trace table you can use.",
+      "image": [
+        "https://shahmikh.com/headshot.jpg"
+      ],
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24",
+      "author": {
+        "@id": "https://shahmikh.com/about#person"
+      },
+      "publisher": {
+        "@id": "https://shahmikh.com/about#person"
+      },
+      "inLanguage": "en",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://shahmikh.com/blog-java-for-loops-arrays-off-by-one"
+      },
+      "citation": [
+        "https://docs.oracle.com/javase/tutorial/java/nutsandbolts/for.html",
+        "https://cr.openjdk.org/~iris/se/10/latestSpec/api/java/lang/ArrayIndexOutOfBoundsException.html"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shahmikh.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://shahmikh.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Java For Loops Over Arrays: Fix Off-by-One Errors",
+          "item": "https://shahmikh.com/blog-java-for-loops-arrays-off-by-one"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the difference between length and length() in Java?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Arrays have a length field written without parentheses, as in scores.length. A String has a length() method, as in name.length(). Mixing them up is a compile error, not a runtime one, so the compiler will point it out."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use an enhanced for loop to change the values in an array?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not for an int array. The loop variable holds a copy of each element, so changing it leaves the array alone, which I confirmed by running it. Use a standard loop with scores[i] = ... when you need to change values."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do I get an error only for some inputs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A loop may work for most arrays and fail on an edge case such as an empty array or one element. That is why the trace routine checks the first pass, the last pass and the empty array every time, not just the typical case."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav-row">
+    <a href="/" class="brand"><img class="brand-logo" src="logo.svg" width="38" height="38" alt="">Shahmikh</a>
+    <nav class="nav-links" id="nav-links" aria-label="Primary">
+      <a href="courses">Subjects</a><a href="/#how">How it works</a><a href="pricing">Pricing</a><a href="resources">Resources</a><a href="testimonials">Reviews</a><a href="blog" class="is-active">Blog</a><a href="about">About</a><a href="https://portal.shahmikh.com" class="nav-portal" rel="noopener">Portal</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="contact" class="btn btn--ghost">Contact</a>
+      <a href="contact#booking" class="btn btn--primary">Book a free call</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">Java · 6 min read</p>
+      <h1 style="max-width: 24ch;">Java For Loops Over Arrays: Where Off-by-One Errors Come From and How to Trace Them</h1>
+      <p class="post-byline">By <a href="about">Syed Shahmikh Ali</a> · Published 2026-12-24 · Updated 2026-12-24</p>
+    </div>
+  </section>
+
+  <article class="section-tight">
+    <div class="container blog-post-body">
+      <p class="post-lead">An off-by-one error in a Java array loop almost always comes from the loop condition: the valid indexes run from 0 to length - 1, so the condition should be i &lt; length, not i &lt;= length. To catch the mistake before you run the code, trace the first and last pass of the loop on paper, including what happens on an empty array.</p>
+
+      <div class="takeaways">
+        <h2>Key takeaways</h2>
+        <ul><li>For an array of length n, valid indexes are 0 to n - 1. A loop that visits every element uses i = 0 and i &lt; arr.length.</li><li>Reading arr[i + 1] inside the loop means the last pass goes past the end, so the condition must be i &lt; arr.length - 1.</li><li>The enhanced for loop is good for reading every element, but it gives you a copy of each value, so it cannot change an int array.</li><li>Trace only three passes by hand: the first, the last and the one that should not happen. Add the empty array as a fourth check.</li><li>Java reports the mistake as ArrayIndexOutOfBoundsException, and the message names the bad index and the array length.</li></ul>
+      </div>
+
+      <nav class="toc" aria-label="Contents"><p class="toc-title">In this article</p><ol><li><a href="#why-off-by-one">Why do Java array loops go one step too far?</a></li><li><a href="#three-parts">What are the three parts of a for loop, and which one causes the bug?</a></li><li><a href="#i-plus-one">Why does comparing arr[i + 1] break the loop?</a></li><li><a href="#enhanced-for">When should you use the enhanced for loop instead?</a></li><li><a href="#trace-table">How do you trace a loop by hand to catch the bug?</a></li><li><a href="#practice">What is a good practice routine for array loops?</a></li><li><a href="#faq">Frequently asked questions</a></li><li><a href="#sources">Sources</a></li></ol></nav>
+
+      <h2 id="why-off-by-one">Why do Java array loops go one step too far?</h2>
+      <p>Because the first index is 0, so an array with 4 elements has indexes 0, 1, 2 and 3, and index 4 does not exist. A condition of <code>i &lt;= arr.length</code> allows that fourth index, and Java stops the program when it gets there. The class documentation describes the exception as one "thrown to indicate that an array has been accessed with an illegal index" (<a href="https://cr.openjdk.org/~iris/se/10/latestSpec/api/java/lang/ArrayIndexOutOfBoundsException.html" rel="noopener">Java SE 10 API: ArrayIndexOutOfBoundsException</a>).</p>
+<p>I compiled and ran the example below on Java 21. The scores are made-up numbers for the example, and the loop is wrong on purpose:</p>
+<pre><code>int[] scores = {82, 95, 100, 74};
+for (int i = 0; i &lt;= scores.length; i++) {
+    System.out.println(i + " -&gt; " + scores[i]);
+}</code></pre>
+<p>The output was the four lines <code>0 -&gt; 82</code>, <code>1 -&gt; 95</code>, <code>2 -&gt; 100</code> and <code>3 -&gt; 74</code>, then the exception with the message <code>Index 4 out of bounds for length 4</code>. That message is useful: it names the bad index and the length, so you know the loop ran exactly one pass too many. Message wording can differ between Java versions. For more on reading these messages, see <a href="blog-debugging-java-error-messages" rel="noopener">Debugging Java for beginners</a>.</p>
+
+      <h2 id="three-parts">What are the three parts of a for loop, and which one causes the bug?</h2>
+      <p>The three parts are initialization, termination and increment, and the termination test is where almost every off-by-one error lives. The <a href="https://docs.oracle.com/javase/tutorial/java/nutsandbolts/for.html" rel="noopener">Oracle Java tutorial on the for statement</a> says the initialization expression is "executed once, as the loop begins," the loop ends when the termination expression is false, and the increment expression runs "after each iteration through the loop."</p>
+<p>For an array, a standard loop that visits everything looks like this:</p>
+<pre><code>int sum = 0;
+for (int i = 0; i &lt; scores.length; i++) {
+    sum += scores[i];
+}</code></pre>
+<p>Read the condition as a question asked before every pass: is <code>i</code> still a valid index? Once <code>i</code> equals <code>scores.length</code>, the answer is no and the loop stops. Two quick habits help. Use <code>&lt;</code> with <code>length</code>, never <code>&lt;=</code>. And note that <code>length</code> on an array has no parentheses, unlike <code>length()</code> on a String.</p>
+
+      <h2 id="i-plus-one">Why does comparing arr[i + 1] break the loop?</h2>
+      <p>Because on the last pass, <code>i + 1</code> is one past the end. Any loop that looks at a neighbour needs to stop one pass earlier. Here is a small example: count how many times a value is bigger than the one before it, in the array <code>{3, 5, 4, 9}</code>.</p>
+<pre><code>int[] a = {3, 5, 4, 9};
+int rises = 0;
+for (int i = 0; i &lt; a.length - 1; i++) {
+    if (a[i + 1] &gt; a[i]) rises++;
+}
+// rises is 2</code></pre>
+<p>That printed <code>rises = 2</code> when I ran it (3 to 5 is a rise, 5 to 4 is not, 4 to 9 is). When I changed the condition to <code>i &lt; a.length</code>, the program stopped with <code>Index 4 out of bounds for length 4</code>, because the last pass tried to read <code>a[4]</code>. The rule: if the body reads <code>arr[i + 1]</code>, the condition becomes <code>i &lt; arr.length - 1</code>. If it reads <code>arr[i - 1]</code>, start <code>i</code> at 1 instead of 0.</p>
+
+      <h2 id="enhanced-for">When should you use the enhanced for loop instead?</h2>
+      <p>Use it whenever you only need to read every element once, because it removes the index and with it the chance of an off-by-one error. The Oracle tutorial says the enhanced form is "designed for iteration through Collections and arrays" and recommends it "instead of the general form whenever possible."</p>
+<pre><code>int total = 0;
+for (int s : scores) {
+    total += s;
+}</code></pre>
+<p>It has two limits that matter in practice. First, you have no index, so you cannot compare neighbours or print positions. Second, the variable is a copy of the element. In my test I wrote <code>s = s + 10;</code> inside an enhanced loop over <code>{72, 85, 90, 64}</code> and printed the array afterwards: it was still <code>[72, 85, 90, 64]</code>. A standard loop with <code>scores[i] = scores[i] + 10;</code> changed it to <code>[82, 95, 100, 74]</code>. So the choice is simple. Read only, use enhanced for. Change values, compare neighbours or need the position, use an index loop. The same split appears for lists in <a href="blog-ap-csa-arraylist-vs-array" rel="noopener">ArrayList versus array</a>.</p>
+
+      <h2 id="trace-table">How do you trace a loop by hand to catch the bug?</h2>
+      <p>Write a small table with one row per pass and check only the passes that can go wrong. For the <code>rises</code> loop above with the corrected condition, the table looks like this:</p>
+<table>
+<thead><tr><th>Pass</th><th>i</th><th>i &lt; a.length - 1 ?</th><th>Compares</th><th>rises after</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>0</td><td>0 &lt; 3, true</td><td>a[1] = 5 and a[0] = 3</td><td>1</td></tr>
+<tr><td>2</td><td>1</td><td>1 &lt; 3, true</td><td>a[2] = 4 and a[1] = 5</td><td>1</td></tr>
+<tr><td>3</td><td>2</td><td>2 &lt; 3, true</td><td>a[3] = 9 and a[2] = 4</td><td>2</td></tr>
+<tr><td>stop</td><td>3</td><td>3 &lt; 3, false</td><td>none</td><td>2</td></tr>
+</tbody>
+</table>
+<p>The method I teach is to check three rows and one extra case:</p>
+<ol>
+<li>The first pass: is the starting index valid, and is anything read before it (<code>arr[i - 1]</code>)?</li>
+<li>The last pass: what is the largest index the body touches, including <code>i + 1</code>?</li>
+<li>The pass that should not happen: write the condition with the first invalid value of <code>i</code> and confirm it is false.</li>
+<li>The empty array: with length 0, a correct loop never runs. In my test, summing an empty array gave 0 and no error.</li>
+</ol>
+<p>This takes a minute and replaces guessing. It is also the habit that pays off on the AP CSA free-response section, where you cannot run your code.</p>
+
+      <h2 id="practice">What is a good practice routine for array loops?</h2>
+      <p>Do four short tasks, predicting the output on paper before running each one. I would take them in this order:</p>
+<ol>
+<li>Sum an array with a standard loop, then again with an enhanced loop, and confirm both give the same total.</li>
+<li>Print an array backwards. The loop starts at <code>a.length - 1</code>, uses <code>i &gt;= 0</code> and decrements. For <code>{3, 5, 4, 9}</code> it printed <code>9 4 5 3</code>.</li>
+<li>Reverse an array in place by swapping <code>r[i]</code> with <code>r[r.length - 1 - i]</code> while <code>i &lt; r.length / 2</code>. For <code>{1, 2, 3, 4, 5}</code> the result was <code>[5, 4, 3, 2, 1]</code>, and the middle element stays put.</li>
+<li>Count the rises as above, then deliberately break the condition and read the error message.</li>
+</ol>
+<p>After each task, try an empty array and a one-element array. If you want someone to check your trace tables as you go, my <a href="courses" rel="noopener">computer science courses</a> cover AP CSA and Java, and you can <a href="contact#booking" rel="noopener">book a free call</a> to talk through where you are stuck.</p>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="faq-list">
+        <details class="faq-item"><summary>What is the difference between length and length() in Java? <span class="icon" aria-hidden="true"></span></summary><p>Arrays have a length field written without parentheses, as in scores.length. A String has a length() method, as in name.length(). Mixing them up is a compile error, not a runtime one, so the compiler will point it out.</p></details>
+        <details class="faq-item"><summary>Can I use an enhanced for loop to change the values in an array? <span class="icon" aria-hidden="true"></span></summary><p>Not for an int array. The loop variable holds a copy of each element, so changing it leaves the array alone, which I confirmed by running it. Use a standard loop with scores[i] = ... when you need to change values.</p></details>
+        <details class="faq-item"><summary>Why do I get an error only for some inputs? <span class="icon" aria-hidden="true"></span></summary><p>A loop may work for most arrays and fail on an edge case such as an empty array or one element. That is why the trace routine checks the first pass, the last pass and the empty array every time, not just the typical case.</p></details>
+      </div>
+
+      <h2 id="sources">Sources</h2>
+      <ul class="post-sources"><li><a href="https://docs.oracle.com/javase/tutorial/java/nutsandbolts/for.html" rel="noopener">The Java Tutorials (Oracle): The for Statement</a></li><li><a href="https://cr.openjdk.org/~iris/se/10/latestSpec/api/java/lang/ArrayIndexOutOfBoundsException.html" rel="noopener">Java SE 10 API: ArrayIndexOutOfBoundsException</a></li></ul>
+
+      <h2>Related reading</h2>
+      <ul class="post-sources"><li><a href="blog-debugging-java-error-messages">Debugging Java for beginners: read the error first</a></li><li><a href="blog-ap-csa-arraylist-vs-array">AP CSA ArrayList vs array: which to use and FRQ 3</a></li><li><a href="courses">AP CSP, AP CSA and IB CS tutoring</a></li></ul>
+
+      <aside class="author-box">
+  <img src="headshot.jpg" alt="Syed Shahmikh Ali" width="72" height="72" loading="lazy">
+  <div>
+    <p class="author-name">About the author</p>
+    <p><a href="about">Syed Shahmikh Ali</a> is a Preply Super Tutor, in the top 10% of computer science tutors on Preply, Oxford University Press trained, with a mechatronics engineering background. He teaches AP CSP, AP CSA, IB CS, IGCSE CS, Python, Java, Security+ and CCNA one to one.</p>
+    <p class="post-note">Editorial note: this article is checked against the sources listed above. If you spot a mistake, tell me through the <a href="contact">contact page</a> and I will correct it.</p>
+  </div>
+</aside>
+    </div>
+  </article>
+
+  <section class="on-ink cta-band">
+    <div class="container">
+      <p class="eyebrow">Stuck on Java loops?</p>
+      <h2>Book a free call and we will trace your code together</h2>
+      <a href="contact#booking" class="btn btn--gold">Book a Call</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col"><h4>Syed Shahmikh Ali</h4><p>Engineer turned educator — helping students, parents and career-changers with exam strategy, degree and career decisions, and tech skills.</p></div>
+      <div class="footer-col"><h4>Explore</h4><ul><li><a href="about">About</a></li><li><a href="courses">Courses</a></li><li><a href="pricing">Pricing</a></li><li><a href="resources">Resources</a></li><li><a href="blog">Blog</a></li></ul></div>
+      <div class="footer-col"><h4>Programs</h4><ul><li><a href="kids">Kids AI Program</a></li><li><a href="courses">Security+ &amp; CCNA</a></li><li><a href="courses">AP CSP, CSA &amp; IB CS</a></li><li><a href="career-guidance">Career Guidance</a></li><li><a href="ai-for-teams">AI for Teams</a></li></ul></div>
+      <div class="footer-col"><h4>Connect</h4><ul><li><a href="contact">Contact</a></li><li><a href="faq">FAQ</a></li><li><a href="testimonials">Testimonials</a></li><li><a class="social-link" href="https://www.youtube.com/channel/UCB7mB0eotW74qMWaU1fnaSA" data-network="youtube" rel="noopener" target="_blank">YouTube</a></li><li><a class="social-link" href="https://www.instagram.com/shahmikh.ali" data-network="instagram" rel="noopener" target="_blank">Instagram</a></li><li><a class="social-link" href="https://www.linkedin.com/in/syed-shahmikh-ali-6b962b201/" data-network="linkedin" rel="noopener" target="_blank">LinkedIn</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Syed Shahmikh Ali. All rights reserved. · <a href="privacy">Privacy</a> · <a href="terms">Terms</a></span><span>Teaching students across the US, UK &amp; Europe.</span></div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
