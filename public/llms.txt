@@ -33,6 +33,7 @@
 - [YouTube](https://www.youtube.com/channel/UCB7mB0eotW74qMWaU1fnaSA)
 
 ## Blog posts (exam guides and study advice)
+- [Python Functions: Parameters, Return and Practice](https://shahmikh.com/blog-python-functions-parameters-return): Learn Python functions: parameters, return versus print, local variables and default arguments, with code run on Python 3.13 and a week of practice tasks.
 - [Java For Loops Over Arrays: Fix Off-by-One Errors](https://shahmikh.com/blog-java-for-loops-arrays-off-by-one): Learn how to write Java for loops over arrays without off-by-one errors: the three loop parts, when enhanced for fails, and a trace table you can use.
 - [Packet Tracer for CCNA: What to Practise First](https://shahmikh.com/blog-ccna-packet-tracer-practice): Practise addressing, VLANs, static routes, OSPF, then ACLs and NAT in Cisco Packet Tracer. A five lab order for CCNA v1.1 and v2.0, with faults to fix.
 - [IB Computer Science IA 2027: How to Choose a Project](https://shahmikh.com/blog-ib-computer-science-internal-assessment): How to pick an IB Computer Science IA project for first assessment 2027, what the five criteria reward out of 30 marks, and a worked example to copy from.

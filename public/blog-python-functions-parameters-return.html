@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Python Functions: Parameters, Return and Practice</title>
+<meta name="description" content="Learn Python functions: parameters, return versus print, local variables and default arguments, with code run on Python 3.13 and a week of practice tasks.">
+<meta name="theme-color" content="#0B1B33">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://shahmikh.com/blog-python-functions-parameters-return">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Python Functions: Parameters, Return and Practice">
+<meta property="og:description" content="Learn Python functions: parameters, return versus print, local variables and default arguments, with code run on Python 3.13 and a week of practice tasks.">
+<meta property="og:url" content="https://shahmikh.com/blog-python-functions-parameters-return">
+<meta property="og:image" content="https://shahmikh.com/headshot.jpg">
+<meta property="article:published_time" content="2026-12-28">
+<meta property="article:modified_time" content="2026-12-28">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Python Functions: Parameters, Return and Practice">
+<meta name="twitter:description" content="Learn Python functions: parameters, return versus print, local variables and default arguments, with code run on Python 3.13 and a week of practice tasks.">
+<meta name="twitter:image" content="https://shahmikh.com/headshot.jpg">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="pages.css">
+<link rel="stylesheet" href="theme.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://shahmikh.com/about#person",
+      "name": "Syed Shahmikh Ali",
+      "url": "https://shahmikh.com/about",
+      "image": "https://shahmikh.com/headshot.jpg",
+      "jobTitle": "Tutor and career mentor",
+      "knowsAbout": [
+        "AP Computer Science A",
+        "AP Computer Science Principles",
+        "IB Computer Science",
+        "Java",
+        "Python",
+        "CompTIA Security+",
+        "Cisco CCNA"
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Python Functions: Parameters, Return and Practice",
+      "description": "Learn Python functions: parameters, return versus print, local variables and default arguments, with code run on Python 3.13 and a week of practice tasks.",
+      "image": [
+        "https://shahmikh.com/headshot.jpg"
+      ],
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-28",
+      "author": {
+        "@id": "https://shahmikh.com/about#person"
+      },
+      "publisher": {
+        "@id": "https://shahmikh.com/about#person"
+      },
+      "inLanguage": "en",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://shahmikh.com/blog-python-functions-parameters-return"
+      },
+      "citation": [
+        "https://docs.python.org/3/tutorial/controlflow.html",
+        "https://docs.python.org/3/reference/compound_stmts.html"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shahmikh.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://shahmikh.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Python Functions: Parameters, Return and Practice",
+          "item": "https://shahmikh.com/blog-python-functions-parameters-return"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Should I use print or return inside a function?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Return the value if any other code will use it, and print only where a person needs to read it. A function that returns can be tested and reused, while one that prints cannot."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my function print None?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The function has no return statement, or the code path you took did not reach one, so Python returned None. Print the call itself, for example print(my_function(3)), and check that the function returns a value on every path."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to know functions before AP Computer Science or IGCSE?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You will use them in both, but the Java in AP Computer Science calls them methods and needs types and a class around them. Learning the idea of parameters and return values in Python first carries over well."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav-row">
+    <a href="/" class="brand"><img class="brand-logo" src="logo.svg" width="38" height="38" alt="">Shahmikh</a>
+    <nav class="nav-links" id="nav-links" aria-label="Primary">
+      <a href="courses">Subjects</a><a href="/#how">How it works</a><a href="pricing">Pricing</a><a href="resources">Resources</a><a href="testimonials">Reviews</a><a href="blog" class="is-active">Blog</a><a href="about">About</a><a href="https://portal.shahmikh.com" class="nav-portal" rel="noopener">Portal</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="contact" class="btn btn--ghost">Contact</a>
+      <a href="contact#booking" class="btn btn--primary">Book a free call</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">Python · 7 min read</p>
+      <h1 style="max-width: 24ch;">Python Functions for Beginners: Parameters, Return Values and a Practice Routine</h1>
+      <p class="post-byline">By <a href="about">Syed Shahmikh Ali</a> · Published 2026-12-28 · Updated 2026-12-28</p>
+    </div>
+  </section>
+
+  <article class="section-tight">
+    <div class="container blog-post-body">
+      <p class="post-lead">A Python function takes values in through parameters and gives a value back with return, and the most common beginner bug is printing a result when the function should return it. Learn it by predicting the output of short functions before you run them, then breaking one on purpose.</p>
+
+      <div class="takeaways">
+        <h2>Key takeaways</h2>
+        <ul><li>Parameters are the names in the definition and arguments are the values you pass in the call.</li><li>print shows a value on screen, while return gives it to the code that called the function.</li><li>A function with no return statement returns None.</li><li>Variables assigned inside a function are local and do not change a variable of the same name outside.</li><li>Never use an empty list as a default value. Use None and create the list inside the function.</li></ul>
+      </div>
+
+      <nav class="toc" aria-label="Contents"><p class="toc-title">In this article</p><ol><li><a href="#what">What is a Python function, and what do parameters and return do?</a></li><li><a href="#print-vs-return">What is the difference between print and return?</a></li><li><a href="#scope">Why does a variable inside a function not change the one outside?</a></li><li><a href="#defaults">How do default and keyword arguments work?</a></li><li><a href="#mutable">What goes wrong with a list as a default value?</a></li><li><a href="#return-none">How should a function handle the case where there is no answer?</a></li><li><a href="#routine">What practice routine works for functions?</a></li><li><a href="#faq">Frequently asked questions</a></li><li><a href="#sources">Sources</a></li></ol></nav>
+
+      <h2 id="what">What is a Python function, and what do parameters and return do?</h2>
+      <p>A function is a named block of code that you run by calling its name. Parameters are the names in the brackets of the definition, and <code>return</code> sends a value back to the line that made the call.</p>
+<p>The <a href="https://docs.python.org/3/tutorial/controlflow.html" rel="noopener">Python tutorial</a> says the keyword <code>def</code> "must be followed by the function name and the parenthesized list of formal parameters", and that the body "must be indented". The <a href="https://docs.python.org/3/reference/compound_stmts.html" rel="noopener">language reference</a> adds a detail that explains many beginner bugs: "The function definition does not execute the function body; this gets executed only when the function is called."</p>
+<pre><code>def area(width, height):
+    return width * height
+
+print(area(3, 4))</code></pre>
+<p>This prints <code>12</code>. The names <code>width</code> and <code>height</code> are parameters. The values 3 and 4 in the call are arguments.</p>
+
+      <h2 id="print-vs-return">What is the difference between print and return?</h2>
+      <p><code>print</code> shows something on the screen and <code>return</code> hands a value back to your program. A function that only prints gives the caller nothing to use. This is the most common confusion I see, so predict the output of this before you read on:</p>
+<pre><code>def show_area(width, height):
+    print(width * height)
+
+result = show_area(3, 4)
+print(result)</code></pre>
+<pre><code>12
+None</code></pre>
+<p>The <code>12</code> comes from the print inside the function. The <code>None</code> is what <code>result</code> actually holds. The tutorial puts it plainly: "even functions without a <code>return</code> statement do return a value, albeit a rather boring one. This value is called <code>None</code>." It also says that "Falling off the end of a function also returns <code>None</code>."</p>
+<p>My rule: if another line of code will use the answer, return it. Print only at the point where a person needs to read it.</p>
+
+      <h2 id="scope">Why does a variable inside a function not change the one outside?</h2>
+      <p>Because every call gets its own local variables, and assigning to a name inside a function creates a local one. The tutorial describes this: "all variable assignments in a function store the value in the local symbol table".</p>
+<pre><code>total = 10
+
+def add_five(n):
+    total = n + 5
+    return total
+
+print(add_five(1), total)</code></pre>
+<pre><code>6 10</code></pre>
+<p>The function's <code>total</code> and the outer <code>total</code> are two different variables. If you want a function to change something, return the new value and assign it where you call the function: <code>total = add_five(1)</code>.</p>
+
+      <h2 id="defaults">How do default and keyword arguments work?</h2>
+      <p>A default value is used when the caller leaves that argument out, and a keyword argument lets the caller name the parameter instead of relying on position. The tutorial notes that keyword arguments "must follow positional arguments" and that "their order is not important".</p>
+<pre><code>def grade(score, pass_mark=50):
+    if score &gt;= 80:
+        return "distinction"
+    if score &gt;= pass_mark:
+        return "pass"
+    return "not yet"
+
+print(grade(85))
+print(grade(60))
+print(grade(40))
+print(grade(40, pass_mark=30))
+print(grade(pass_mark=30, score=35))</code></pre>
+<pre><code>distinction
+pass
+not yet
+pass
+pass</code></pre>
+<p>Notice that this function has three <code>return</code> lines. The first one that runs ends the function straight away, so there is no need for <code>elif</code>.</p>
+
+      <h2 id="mutable">What goes wrong with a list as a default value?</h2>
+      <p>The same list is shared by every call, so items pile up between calls. The reference explains why: the default "expression is evaluated once, when the function is defined, and that the same 'pre-computed' value is used for each call." The tutorial calls this an "Important warning" for mutable defaults such as lists.</p>
+<pre><code>def add_item(item, basket=[]):
+    basket.append(item)
+    return basket
+
+print(add_item("pen"))
+print(add_item("ruler"))</code></pre>
+<pre><code>['pen']
+['pen', 'ruler']</code></pre>
+<p>The second call was meant to start a new basket. Use <code>None</code> as the default and create the list inside, which is the fix the tutorial shows:</p>
+<pre><code>def add_item(item, basket=None):
+    if basket is None:
+        basket = []
+    basket.append(item)
+    return basket
+
+print(add_item("pen"))
+print(add_item("ruler"))</code></pre>
+<pre><code>['pen']
+['ruler']</code></pre>
+
+      <h2 id="return-none">How should a function handle the case where there is no answer?</h2>
+      <p>Decide on purpose what comes back, and make every path through the function do it. Two small examples I like for practice:</p>
+<pre><code>def average(numbers):
+    if len(numbers) == 0:
+        return None
+    return sum(numbers) / len(numbers)
+
+print(average([4, 6, 8]))
+print(average([]))</code></pre>
+<pre><code>6.0
+None</code></pre>
+<p>Without the first <code>if</code>, <code>average([])</code> would divide by zero and crash. Returning <code>None</code> is a choice you then have to deal with at the call site, and it is a better choice than a hidden crash.</p>
+<p>Loops with an early return have a quieter version of the same trap:</p>
+<pre><code>def first_even(nums):
+    for n in nums:
+        if n % 2 == 0:
+            return n
+
+print(first_even([1, 3, 6, 8]))
+print(first_even([1, 3]))</code></pre>
+<pre><code>6
+None</code></pre>
+<p>When no even number exists, the loop ends and the function falls off the end, so <code>None</code> comes back. Test the empty case and the not-found case every time.</p>
+
+      <h2 id="routine">What practice routine works for functions?</h2>
+      <p>Write the call before the function, predict the output, then fill in the body. This is my suggested order for a week, one function a day:</p>
+<ol>
+<li><code>area(width, height)</code> that returns the product. Then make a copy that prints instead and compare what the caller receives.</li>
+<li><code>count_vowels(word)</code> that returns a number. It should give 5 for "Education" and 0 for "rhythm".</li>
+<li><code>grade(score, pass_mark=50)</code> with the boundaries 49, 50, 79 and 80.</li>
+<li><code>average(numbers)</code> that handles an empty list.</li>
+<li><code>first_even(nums)</code> that returns <code>None</code> when there is none, and a test for each case.</li>
+<li>Break a default on purpose: write <code>add_item</code> with <code>basket=[]</code>, call it three times, then fix it.</li>
+<li>Take one program you wrote earlier with repeated code and move the repeated part into a function.</li>
+</ol>
+<p>Before each run, write the expected output on paper. When the real output differs, find the first line where your picture of the program was wrong. Loops and if statements feed straight into this, so if those are shaky, start with <a href="blog-python-loops-and-conditionals-practice">the loops and conditionals practice routine</a>.</p>
+<p>If you would like someone to watch you work through these and point out where the reasoning slips, I teach Python one to one. See the <a href="courses">computer science courses</a> or <a href="contact#booking">book a free call</a>.</p>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="faq-list">
+        <details class="faq-item"><summary>Should I use print or return inside a function? <span class="icon" aria-hidden="true"></span></summary><p>Return the value if any other code will use it, and print only where a person needs to read it. A function that returns can be tested and reused, while one that prints cannot.</p></details>
+        <details class="faq-item"><summary>Why does my function print None? <span class="icon" aria-hidden="true"></span></summary><p>The function has no return statement, or the code path you took did not reach one, so Python returned None. Print the call itself, for example print(my_function(3)), and check that the function returns a value on every path.</p></details>
+        <details class="faq-item"><summary>Do I need to know functions before AP Computer Science or IGCSE? <span class="icon" aria-hidden="true"></span></summary><p>You will use them in both, but the Java in AP Computer Science calls them methods and needs types and a class around them. Learning the idea of parameters and return values in Python first carries over well.</p></details>
+      </div>
+
+      <h2 id="sources">Sources</h2>
+      <ul class="post-sources"><li><a href="https://docs.python.org/3/tutorial/controlflow.html" rel="noopener">Python documentation: More Control Flow Tools</a></li><li><a href="https://docs.python.org/3/reference/compound_stmts.html" rel="noopener">Python language reference: Compound statements</a></li></ul>
+
+      <h2>Related reading</h2>
+      <ul class="post-sources"><li><a href="blog-python-loops-and-conditionals-practice">Python Loops and Conditionals: A Practice Routine</a></li><li><a href="blog-python-or-java-first-language">Python or Java as a first programming language</a></li><li><a href="courses">Computer science and Python courses</a></li></ul>
+
+      <aside class="author-box">
+  <img src="headshot.jpg" alt="Syed Shahmikh Ali" width="72" height="72" loading="lazy">
+  <div>
+    <p class="author-name">About the author</p>
+    <p><a href="about">Syed Shahmikh Ali</a> is a Preply Super Tutor, in the top 10% of computer science tutors on Preply, Oxford University Press trained, with a mechatronics engineering background. He teaches AP CSP, AP CSA, IB CS, IGCSE CS, Python, Java, Security+ and CCNA one to one.</p>
+    <p class="post-note">Editorial note: this article is checked against the sources listed above. If you spot a mistake, tell me through the <a href="contact">contact page</a> and I will correct it.</p>
+  </div>
+</aside>
+    </div>
+  </article>
+
+  <section class="on-ink cta-band">
+    <div class="container">
+      <p class="eyebrow">Stuck on functions?</p>
+      <h2>Book a free call and we will trace one together</h2>
+      <a href="contact#booking" class="btn btn--gold">Book a Call</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col"><h4>Syed Shahmikh Ali</h4><p>Engineer turned educator — helping students, parents and career-changers with exam strategy, degree and career decisions, and tech skills.</p></div>
+      <div class="footer-col"><h4>Explore</h4><ul><li><a href="about">About</a></li><li><a href="courses">Courses</a></li><li><a href="pricing">Pricing</a></li><li><a href="resources">Resources</a></li><li><a href="blog">Blog</a></li></ul></div>
+      <div class="footer-col"><h4>Programs</h4><ul><li><a href="kids">Kids AI Program</a></li><li><a href="courses">Security+ &amp; CCNA</a></li><li><a href="courses">AP CSP, CSA &amp; IB CS</a></li><li><a href="career-guidance">Career Guidance</a></li><li><a href="ai-for-teams">AI for Teams</a></li></ul></div>
+      <div class="footer-col"><h4>Connect</h4><ul><li><a href="contact">Contact</a></li><li><a href="faq">FAQ</a></li><li><a href="testimonials">Testimonials</a></li><li><a class="social-link" href="https://www.youtube.com/channel/UCB7mB0eotW74qMWaU1fnaSA" data-network="youtube" rel="noopener" target="_blank">YouTube</a></li><li><a class="social-link" href="https://www.instagram.com/shahmikh.ali" data-network="instagram" rel="noopener" target="_blank">Instagram</a></li><li><a class="social-link" href="https://www.linkedin.com/in/syed-shahmikh-ali-6b962b201/" data-network="linkedin" rel="noopener" target="_blank">LinkedIn</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Syed Shahmikh Ali. All rights reserved. · <a href="privacy">Privacy</a> · <a href="terms">Terms</a></span><span>Teaching students across the US, UK &amp; Europe.</span></div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
