@@ -64,3 +64,14 @@ free-guide AI prompts (6 Nov)
   - 5 Jan csp-scorecard (score sheet) -> AP CS & IB -> blog-ap-csp-create-task
   Next weekly run should start at 6 Jan. Ideas not yet used: podium/ranking, progress ring, polaroid/ID card, stopwatch, browser tab bar.
   Builder notes: title of about 26 characters or less fits on one line and moves the alt text button to y=492 and description to y=400 (two-line titles: 535 and 443); screenshot before typing alt text. For months after Dec click the calendar arrow at (884,86). Typing without focus can land in the link field, so check it.
+
+- 2026-12-30: weekly run scheduled 7 new pins (all with alt text, 12:00 PKT, 7 new styles in pin-styles/mk7.py; one per day). Scheduled list checked after: 13 pins, 31 Dec to 12 Jan, no gaps.
+  - 6 Jan csp-podium (podium ranking) -> AP CS & IB -> blog-ap-csp-multiple-choice
+  - 7 Jan paper1-ring (progress ring) -> AP CS & IB -> blog-igcse-computer-science-paper-1
+  - 8 Jan kids-idcard (ID card) -> Raising a Future Tech Kid -> /kids
+  - 9 Jan py-browser (browser tab window) -> AP CS & IB -> blog-python-functions-parameters-return
+  - 10 Jan loop-metro (metro line) -> AP CS & IB -> blog-java-for-loops-arrays-off-by-one
+  - 11 Jan ia-card (trading card stats) -> AP CS & IB -> blog-ib-computer-science-internal-assessment
+  - 12 Jan csp-stopwatch (stopwatch) -> AP CS & IB -> blog-ap-csp-multiple-choice
+  Next weekly run should start at 13 Jan. Ideas not yet used: polaroid, sticker sheet, bookshelf spines, recipe card, road sign, lock/key, elevator panel.
+  Builder notes: calendar next-month arrow (884,86), day cells y=226 (4-10 Jan) and y=266 (11-17 Jan); wait action max is 10s; Pin Scheduled dialog appears within about 10 to 18s. New posts not yet pinned: blog-python-functions-parameters-return and blog-java-for-loops-arrays-off-by-one were pinned this run.
