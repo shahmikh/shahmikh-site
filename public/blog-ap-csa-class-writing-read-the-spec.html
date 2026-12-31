@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AP CSA Class FRQ: Read the Spec Before You Code</title>
+<meta name="description" content="AP CSA Question 2 asks you to write a whole class. See how it is scored, a three-pass way to read the spec, a tested example and the mistakes that lose marks.">
+<meta name="theme-color" content="#0B1B33">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://shahmikh.com/blog-ap-csa-class-writing-read-the-spec">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AP CSA Class FRQ: Read the Spec Before You Code">
+<meta property="og:description" content="AP CSA Question 2 asks you to write a whole class. See how it is scored, a three-pass way to read the spec, a tested example and the mistakes that lose marks.">
+<meta property="og:url" content="https://shahmikh.com/blog-ap-csa-class-writing-read-the-spec">
+<meta property="og:image" content="https://shahmikh.com/headshot.jpg">
+<meta property="article:published_time" content="2026-12-31">
+<meta property="article:modified_time" content="2026-12-31">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AP CSA Class FRQ: Read the Spec Before You Code">
+<meta name="twitter:description" content="AP CSA Question 2 asks you to write a whole class. See how it is scored, a three-pass way to read the spec, a tested example and the mistakes that lose marks.">
+<meta name="twitter:image" content="https://shahmikh.com/headshot.jpg">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="pages.css">
+<link rel="stylesheet" href="theme.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://shahmikh.com/about#person",
+      "name": "Syed Shahmikh Ali",
+      "url": "https://shahmikh.com/about",
+      "image": "https://shahmikh.com/headshot.jpg",
+      "jobTitle": "Tutor and career mentor",
+      "knowsAbout": [
+        "AP Computer Science A",
+        "AP Computer Science Principles",
+        "IB Computer Science",
+        "Java",
+        "Python",
+        "CompTIA Security+",
+        "Cisco CCNA"
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "AP CSA Class FRQ: Read the Spec Before You Code",
+      "description": "AP CSA Question 2 asks you to write a whole class. See how it is scored, a three-pass way to read the spec, a tested example and the mistakes that lose marks.",
+      "image": [
+        "https://shahmikh.com/headshot.jpg"
+      ],
+      "datePublished": "2026-12-31",
+      "dateModified": "2026-12-31",
+      "author": {
+        "@id": "https://shahmikh.com/about#person"
+      },
+      "publisher": {
+        "@id": "https://shahmikh.com/about#person"
+      },
+      "inLanguage": "en",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://shahmikh.com/blog-ap-csa-class-writing-read-the-spec"
+      },
+      "citation": [
+        "https://apstudents.collegeboard.org/courses/ap-computer-science-a/assessment",
+        "https://apcentral.collegeboard.org/media/pdf/ap24-apc-computer-science-a-q2.pdf",
+        "https://apcentral.collegeboard.org/pdf/ap-computer-science-a-course-and-exam-description.pdf"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shahmikh.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://shahmikh.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AP CSA Class FRQ: Read the Spec Before You Code",
+          "item": "https://shahmikh.com/blog-ap-csa-class-writing-read-the-spec"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I need to write import statements or comments on the class question?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "None of the nine scoring points in the 2024 guideline is for imports or comments, so spend your time on the header, variables, constructor and methods. Check the guideline for the year you sit, since details can change."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should instance variables be public or private?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Private. The 2024 guideline asks for private instance variables, and private is the normal choice anyway because the object should control its own data through its methods."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I cannot work out the logic of one method?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Write its complete header and a reasonable attempt anyway. In the 2024 guideline the header and the behaviour were separate points, so a correct header can earn a mark even when the body is unfinished."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav-row">
+    <a href="/" class="brand"><img class="brand-logo" src="logo.svg" width="38" height="38" alt="">Shahmikh</a>
+    <nav class="nav-links" id="nav-links" aria-label="Primary">
+      <a href="courses">Subjects</a><a href="/#how">How it works</a><a href="pricing">Pricing</a><a href="resources">Resources</a><a href="testimonials">Reviews</a><a href="blog" class="is-active">Blog</a><a href="about">About</a><a href="https://portal.shahmikh.com" class="nav-portal" rel="noopener">Portal</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="contact" class="btn btn--ghost">Contact</a>
+      <a href="contact#booking" class="btn btn--primary">Book a free call</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">AP Computer Science A · 6 min read</p>
+      <h1 style="max-width: 24ch;">AP CSA Class Free-Response: How to Read the Specification Before You Write Code</h1>
+      <p class="post-byline">By <a href="about">Syed Shahmikh Ali</a> · Published 2026-12-31 · Updated 2026-12-31</p>
+    </div>
+  </section>
+
+  <article class="section-tight">
+    <div class="container blog-post-body">
+      <p class="post-lead">On the AP CSA class question you write a complete class from a description, and most of the marks go to the skeleton: header, private instance variables, constructor and method headers. Read the specification three times before coding, once for what the object remembers, once for the constructor and once for each method's exact header, and you secure those marks first.</p>
+
+      <div class="takeaways">
+        <h2>Key takeaways</h2>
+        <ul><li>College Board describes Question 2 as Class Design: you write a new class that defines a type and meets method specifications.</li><li>In the 2024 version, 9 points were split mostly between skeleton items and a few logic items, so the structure of the class earns real marks.</li><li>Read the spec three times: what the object remembers, what the constructor receives, and the full header of every method.</li><li>Return a String when the spec says returns; printing it lost the point in the 2024 scoring guideline.</li><li>Never write static on instance variables, and never put a type in front of a variable name inside the constructor.</li></ul>
+      </div>
+
+      <nav class="toc" aria-label="Contents"><p class="toc-title">In this article</p><ol><li><a href="#what-is-q2">What does the AP CSA class question ask you to do?</a></li><li><a href="#how-scored">How is a class-writing question scored?</a></li><li><a href="#read-spec">How do you read the specification before you write any code?</a></li><li><a href="#worked-example">What does a finished class look like for a made-up specification?</a></li><li><a href="#mistakes">Which mistakes cost the most marks on this question?</a></li><li><a href="#practice">How should you practise it?</a></li><li><a href="#faq">Frequently asked questions</a></li><li><a href="#sources">Sources</a></li></ol></nav>
+
+      <h2 id="what-is-q2">What does the AP CSA class question ask you to do?</h2>
+      <p>It asks you to write a whole new class from a written description. College Board lists it as Question 2, "Class Design," where you "write a new class that defines a type and meets method specifications" (<a href="https://apstudents.collegeboard.org/courses/ap-computer-science-a/assessment" rel="noopener">AP Computer Science A assessment page</a>). It is one of four free-response questions, and the free-response section is 45% of the exam score on that page.</p>
+<p>The other three questions give you a class that already exists and ask you to write methods or loops inside it. This one gives you nothing to start from, so the whole skeleton is your job: the class header, the variables, the constructor and every method header. That is why students who are fine on the other questions can still drop easy marks here.</p>
+
+      <h2 id="how-scored">How is a class-writing question scored?</h2>
+      <p>Mostly in small separate points for the skeleton, then a few points for the logic. The 2024 version of this question was worth 9 points, and the <a href="https://apcentral.collegeboard.org/media/pdf/ap24-apc-computer-science-a-q2.pdf" rel="noopener">2024 Question 2 scoring guideline</a> splits them like this: one point for the class header, one for the instance variables, one for the constructor, one for the method headers, then four points for the behaviour of the main method and one for the accessor that returns a string.</p>
+<p>Several of those points are about details, not cleverness. The guideline for that question says the instance variables point is lost if a variable is declared static, the constructor must store the parameters it is given, and the final method must return the string, because printing it loses the point. Treat that as a sample of how the question is marked, not a promise about next year. The scoring guideline for the year you sit is the one that counts.</p>
+
+      <h2 id="read-spec">How do you read the specification before you write any code?</h2>
+      <p>Read it three times with a pen, each time looking for one thing. This is the routine I teach, and it is my own method, not a College Board rule.</p>
+<ol>
+<li><strong>Nouns that must be remembered.</strong> Anything the object has to know after a method finishes becomes a private instance variable. Circle each one and write its type.</li>
+<li><strong>The constructor sentence.</strong> Find the line that says what the constructor receives. Write the header first, then one assignment per parameter.</li>
+<li><strong>One line per method.</strong> For each method write the full header: access, return type, name, parameter types. The words "returns" and "prints" matter, because they decide between a return type and <code>void</code>.</li>
+</ol>
+<p>Only after those three passes do you write method bodies. By then the header, variables, constructor and every method header are already on the page, so you have secured the skeleton points before the harder logic begins.</p>
+
+      <h2 id="worked-example">What does a finished class look like for a made-up specification?</h2>
+      <p>Here is an example specification I wrote for practice. It is not from any exam. A <code>HabitTracker</code> object is created with a habit name and a weekly goal in minutes. It has a method <code>logSession(int minutes)</code> that adds the minutes to the running total, but ignores zero or negative values. It has <code>goalReached()</code>, which returns true when the total has reached the goal, and <code>getSummary()</code>, which returns text such as <code>Java practice: 95 of 120 minutes</code>.</p>
+<p>Passing the three-pass routine over that text gives three variables (name, goal, total), one constructor with two parameters, and three methods. The class I wrote:</p>
+<pre><code>public class HabitTracker {
+    private String name;
+    private int goalMinutes;
+    private int totalMinutes;
+
+    public HabitTracker(String habitName, int weeklyGoal) {
+        name = habitName;
+        goalMinutes = weeklyGoal;
+        totalMinutes = 0;
+    }
+
+    public void logSession(int minutes) {
+        if (minutes &gt; 0) {
+            totalMinutes += minutes;
+        }
+    }
+
+    public boolean goalReached() {
+        return totalMinutes &gt;= goalMinutes;
+    }
+
+    public String getSummary() {
+        return name + ": " + totalMinutes + " of " + goalMinutes + " minutes";
+    }
+}</code></pre>
+<p>I compiled this on Java 21 and ran it with a goal of 120. After logging 45, then -10, then 50, <code>getSummary()</code> returned <code>Java practice: 95 of 120 minutes</code> and <code>goalReached()</code> returned <code>false</code>. After logging 30 more it returned <code>Java practice: 125 of 120 minutes</code> and <code>true</code>. The -10 was ignored, as the specification asked.</p>
+
+      <h2 id="mistakes">Which mistakes cost the most marks on this question?</h2>
+      <p>The costly ones are almost always skeleton mistakes, not logic mistakes. Check each of these before you move on:</p>
+<ul>
+<li><strong>Static variables.</strong> Writing <code>private static int total</code> makes one value shared by every object. The 2024 guideline names this as a lost point.</li>
+<li><strong>Print instead of return.</strong> If the specification says a method returns a String, use <code>return</code>. A <code>System.out.println</code> inside it gives the caller nothing.</li>
+<li><strong>Ignoring a parameter.</strong> A constructor that takes a name and then sets <code>name = ""</code> loses the constructor point. Every parameter should end up stored.</li>
+<li><strong>Wrong header.</strong> A method declared <code>void</code> that should return an <code>int</code>, or a parameter of the wrong type, loses the header point even if the body is perfect.</li>
+<li><strong>Declaring a local variable by accident.</strong> Writing <code>int total = 0;</code> inside the constructor creates a new local variable and leaves the instance variable at its default. In my class the line is <code>totalMinutes = 0;</code> with no type.</li>
+</ul>
+
+      <h2 id="practice">How should you practise it?</h2>
+      <p>Practise the skeleton separately from the logic, then put them together. College Board publishes the question and scoring guideline for each past exam, and the course description lists this question type in its contents (<a href="https://apcentral.collegeboard.org/pdf/ap-computer-science-a-course-and-exam-description.pdf" rel="noopener">AP Computer Science A course and exam description</a>), so you can use real past questions once you have done the habit below.</p>
+<ol>
+<li>Take a past Question 2 and spend five minutes writing only the header, variables, constructor and method headers. Check them against the scoring guideline.</li>
+<li>Write the method bodies. Then mark your own answer row by row with the guideline, not by feel.</li>
+<li>A day later, write your own three-method specification for a different object (a library book, a bank card, a music queue), swap it with a friend, and write each other's classes.</li>
+</ol>
+<p>If a class keeps coming out wrong, the cause is usually a gap in Java object basics, which I cover in <a href="blog-java-oop-classes-inheritance-polymorphism" rel="noopener">Java OOP: classes, inheritance and polymorphism</a>. The array-heavy questions have their own post: <a href="blog-ap-csa-arraylist-vs-array" rel="noopener">AP CSA ArrayList vs array and FRQ 3</a>. If you would like someone to mark your attempts against the guideline, my <a href="courses" rel="noopener">AP CSA courses</a> include exactly that, and you can <a href="contact#booking" rel="noopener">book a free call</a> to talk through where you are.</p>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="faq-list">
+        <details class="faq-item"><summary>Do I need to write import statements or comments on the class question? <span class="icon" aria-hidden="true"></span></summary><p>None of the nine scoring points in the 2024 guideline is for imports or comments, so spend your time on the header, variables, constructor and methods. Check the guideline for the year you sit, since details can change.</p></details>
+        <details class="faq-item"><summary>Should instance variables be public or private? <span class="icon" aria-hidden="true"></span></summary><p>Private. The 2024 guideline asks for private instance variables, and private is the normal choice anyway because the object should control its own data through its methods.</p></details>
+        <details class="faq-item"><summary>What if I cannot work out the logic of one method? <span class="icon" aria-hidden="true"></span></summary><p>Write its complete header and a reasonable attempt anyway. In the 2024 guideline the header and the behaviour were separate points, so a correct header can earn a mark even when the body is unfinished.</p></details>
+      </div>
+
+      <h2 id="sources">Sources</h2>
+      <ul class="post-sources"><li><a href="https://apstudents.collegeboard.org/courses/ap-computer-science-a/assessment" rel="noopener">AP Computer Science A: assessment (College Board, AP Students)</a></li><li><a href="https://apcentral.collegeboard.org/media/pdf/ap24-apc-computer-science-a-q2.pdf" rel="noopener">AP Computer Science A 2024 Free-Response Question 2 scoring guideline (College Board)</a></li><li><a href="https://apcentral.collegeboard.org/pdf/ap-computer-science-a-course-and-exam-description.pdf" rel="noopener">AP Computer Science A course and exam description (College Board)</a></li></ul>
+
+      <h2>Related reading</h2>
+      <ul class="post-sources"><li><a href="blog-java-oop-classes-inheritance-polymorphism">Java OOP: classes, inheritance and polymorphism</a></li><li><a href="blog-ap-csa-arraylist-vs-array">AP CSA ArrayList vs array: which to use and FRQ 3</a></li><li><a href="courses">AP CSP, AP CSA and IB CS tutoring</a></li></ul>
+
+      <aside class="author-box">
+  <img src="headshot.jpg" alt="Syed Shahmikh Ali" width="72" height="72" loading="lazy">
+  <div>
+    <p class="author-name">About the author</p>
+    <p><a href="about">Syed Shahmikh Ali</a> is a Preply Super Tutor, in the top 10% of computer science tutors on Preply, Oxford University Press trained, with a mechatronics engineering background. He teaches AP CSP, AP CSA, IB CS, IGCSE CS, Python, Java, Security+ and CCNA one to one.</p>
+    <p class="post-note">Editorial note: this article is checked against the sources listed above. If you spot a mistake, tell me through the <a href="contact">contact page</a> and I will correct it.</p>
+  </div>
+</aside>
+    </div>
+  </article>
+
+  <section class="on-ink cta-band">
+    <div class="container">
+      <p class="eyebrow">Practising AP CSA free-response?</p>
+      <h2>Book a free call and we will mark your class answer together</h2>
+      <a href="contact#booking" class="btn btn--gold">Book a Call</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col"><h4>Syed Shahmikh Ali</h4><p>Engineer turned educator — helping students, parents and career-changers with exam strategy, degree and career decisions, and tech skills.</p></div>
+      <div class="footer-col"><h4>Explore</h4><ul><li><a href="about">About</a></li><li><a href="courses">Courses</a></li><li><a href="pricing">Pricing</a></li><li><a href="resources">Resources</a></li><li><a href="blog">Blog</a></li></ul></div>
+      <div class="footer-col"><h4>Programs</h4><ul><li><a href="kids">Kids AI Program</a></li><li><a href="courses">Security+ &amp; CCNA</a></li><li><a href="courses">AP CSP, CSA &amp; IB CS</a></li><li><a href="career-guidance">Career Guidance</a></li><li><a href="ai-for-teams">AI for Teams</a></li></ul></div>
+      <div class="footer-col"><h4>Connect</h4><ul><li><a href="contact">Contact</a></li><li><a href="faq">FAQ</a></li><li><a href="testimonials">Testimonials</a></li><li><a class="social-link" href="https://www.youtube.com/channel/UCB7mB0eotW74qMWaU1fnaSA" data-network="youtube" rel="noopener" target="_blank">YouTube</a></li><li><a class="social-link" href="https://www.instagram.com/shahmikh.ali" data-network="instagram" rel="noopener" target="_blank">Instagram</a></li><li><a class="social-link" href="https://www.linkedin.com/in/syed-shahmikh-ali-6b962b201/" data-network="linkedin" rel="noopener" target="_blank">LinkedIn</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Syed Shahmikh Ali. All rights reserved. · <a href="privacy">Privacy</a> · <a href="terms">Terms</a></span><span>Teaching students across the US, UK &amp; Europe.</span></div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>

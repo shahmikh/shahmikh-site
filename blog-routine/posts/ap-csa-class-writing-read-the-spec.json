@@ -1,0 +1,95 @@
+{
+  "slug": "ap-csa-class-writing-read-the-spec",
+  "title": "AP CSA Class FRQ: Read the Spec Before You Code",
+  "h1": "AP CSA Class Free-Response: How to Read the Specification Before You Write Code",
+  "description": "AP CSA Question 2 asks you to write a whole class. See how it is scored, a three-pass way to read the spec, a tested example and the mistakes that lose marks.",
+  "eyebrow": "AP Computer Science A",
+  "read_min": 6,
+  "card_summary": "How the AP CSA class-writing question is scored, a three-pass routine for reading the specification, and a worked example that was compiled and run.",
+  "lead": "On the AP CSA class question you write a complete class from a description, and most of the marks go to the skeleton: header, private instance variables, constructor and method headers. Read the specification three times before coding, once for what the object remembers, once for the constructor and once for each method's exact header, and you secure those marks first.",
+  "takeaways": [
+    "College Board describes Question 2 as Class Design: you write a new class that defines a type and meets method specifications.",
+    "In the 2024 version, 9 points were split mostly between skeleton items and a few logic items, so the structure of the class earns real marks.",
+    "Read the spec three times: what the object remembers, what the constructor receives, and the full header of every method.",
+    "Return a String when the spec says returns; printing it lost the point in the 2024 scoring guideline.",
+    "Never write static on instance variables, and never put a type in front of a variable name inside the constructor."
+  ],
+  "sections": [
+    {
+      "id": "what-is-q2",
+      "h2": "What does the AP CSA class question ask you to do?",
+      "html": "<p>It asks you to write a whole new class from a written description. College Board lists it as Question 2, \"Class Design,\" where you \"write a new class that defines a type and meets method specifications\" (<a href=\"https://apstudents.collegeboard.org/courses/ap-computer-science-a/assessment\" rel=\"noopener\">AP Computer Science A assessment page</a>). It is one of four free-response questions, and the free-response section is 45% of the exam score on that page.</p>\n<p>The other three questions give you a class that already exists and ask you to write methods or loops inside it. This one gives you nothing to start from, so the whole skeleton is your job: the class header, the variables, the constructor and every method header. That is why students who are fine on the other questions can still drop easy marks here.</p>"
+    },
+    {
+      "id": "how-scored",
+      "h2": "How is a class-writing question scored?",
+      "html": "<p>Mostly in small separate points for the skeleton, then a few points for the logic. The 2024 version of this question was worth 9 points, and the <a href=\"https://apcentral.collegeboard.org/media/pdf/ap24-apc-computer-science-a-q2.pdf\" rel=\"noopener\">2024 Question 2 scoring guideline</a> splits them like this: one point for the class header, one for the instance variables, one for the constructor, one for the method headers, then four points for the behaviour of the main method and one for the accessor that returns a string.</p>\n<p>Several of those points are about details, not cleverness. The guideline for that question says the instance variables point is lost if a variable is declared static, the constructor must store the parameters it is given, and the final method must return the string, because printing it loses the point. Treat that as a sample of how the question is marked, not a promise about next year. The scoring guideline for the year you sit is the one that counts.</p>"
+    },
+    {
+      "id": "read-spec",
+      "h2": "How do you read the specification before you write any code?",
+      "html": "<p>Read it three times with a pen, each time looking for one thing. This is the routine I teach, and it is my own method, not a College Board rule.</p>\n<ol>\n<li><strong>Nouns that must be remembered.</strong> Anything the object has to know after a method finishes becomes a private instance variable. Circle each one and write its type.</li>\n<li><strong>The constructor sentence.</strong> Find the line that says what the constructor receives. Write the header first, then one assignment per parameter.</li>\n<li><strong>One line per method.</strong> For each method write the full header: access, return type, name, parameter types. The words \"returns\" and \"prints\" matter, because they decide between a return type and <code>void</code>.</li>\n</ol>\n<p>Only after those three passes do you write method bodies. By then the header, variables, constructor and every method header are already on the page, so you have secured the skeleton points before the harder logic begins.</p>"
+    },
+    {
+      "id": "worked-example",
+      "h2": "What does a finished class look like for a made-up specification?",
+      "html": "<p>Here is an example specification I wrote for practice. It is not from any exam. A <code>HabitTracker</code> object is created with a habit name and a weekly goal in minutes. It has a method <code>logSession(int minutes)</code> that adds the minutes to the running total, but ignores zero or negative values. It has <code>goalReached()</code>, which returns true when the total has reached the goal, and <code>getSummary()</code>, which returns text such as <code>Java practice: 95 of 120 minutes</code>.</p>\n<p>Passing the three-pass routine over that text gives three variables (name, goal, total), one constructor with two parameters, and three methods. The class I wrote:</p>\n<pre><code>public class HabitTracker {\n    private String name;\n    private int goalMinutes;\n    private int totalMinutes;\n\n    public HabitTracker(String habitName, int weeklyGoal) {\n        name = habitName;\n        goalMinutes = weeklyGoal;\n        totalMinutes = 0;\n    }\n\n    public void logSession(int minutes) {\n        if (minutes &gt; 0) {\n            totalMinutes += minutes;\n        }\n    }\n\n    public boolean goalReached() {\n        return totalMinutes &gt;= goalMinutes;\n    }\n\n    public String getSummary() {\n        return name + \": \" + totalMinutes + \" of \" + goalMinutes + \" minutes\";\n    }\n}</code></pre>\n<p>I compiled this on Java 21 and ran it with a goal of 120. After logging 45, then -10, then 50, <code>getSummary()</code> returned <code>Java practice: 95 of 120 minutes</code> and <code>goalReached()</code> returned <code>false</code>. After logging 30 more it returned <code>Java practice: 125 of 120 minutes</code> and <code>true</code>. The -10 was ignored, as the specification asked.</p>"
+    },
+    {
+      "id": "mistakes",
+      "h2": "Which mistakes cost the most marks on this question?",
+      "html": "<p>The costly ones are almost always skeleton mistakes, not logic mistakes. Check each of these before you move on:</p>\n<ul>\n<li><strong>Static variables.</strong> Writing <code>private static int total</code> makes one value shared by every object. The 2024 guideline names this as a lost point.</li>\n<li><strong>Print instead of return.</strong> If the specification says a method returns a String, use <code>return</code>. A <code>System.out.println</code> inside it gives the caller nothing.</li>\n<li><strong>Ignoring a parameter.</strong> A constructor that takes a name and then sets <code>name = \"\"</code> loses the constructor point. Every parameter should end up stored.</li>\n<li><strong>Wrong header.</strong> A method declared <code>void</code> that should return an <code>int</code>, or a parameter of the wrong type, loses the header point even if the body is perfect.</li>\n<li><strong>Declaring a local variable by accident.</strong> Writing <code>int total = 0;</code> inside the constructor creates a new local variable and leaves the instance variable at its default. In my class the line is <code>totalMinutes = 0;</code> with no type.</li>\n</ul>"
+    },
+    {
+      "id": "practice",
+      "h2": "How should you practise it?",
+      "html": "<p>Practise the skeleton separately from the logic, then put them together. College Board publishes the question and scoring guideline for each past exam, and the course description lists this question type in its contents (<a href=\"https://apcentral.collegeboard.org/pdf/ap-computer-science-a-course-and-exam-description.pdf\" rel=\"noopener\">AP Computer Science A course and exam description</a>), so you can use real past questions once you have done the habit below.</p>\n<ol>\n<li>Take a past Question 2 and spend five minutes writing only the header, variables, constructor and method headers. Check them against the scoring guideline.</li>\n<li>Write the method bodies. Then mark your own answer row by row with the guideline, not by feel.</li>\n<li>A day later, write your own three-method specification for a different object (a library book, a bank card, a music queue), swap it with a friend, and write each other's classes.</li>\n</ol>\n<p>If a class keeps coming out wrong, the cause is usually a gap in Java object basics, which I cover in <a href=\"blog-java-oop-classes-inheritance-polymorphism.html\" rel=\"noopener\">Java OOP: classes, inheritance and polymorphism</a>. The array-heavy questions have their own post: <a href=\"blog-ap-csa-arraylist-vs-array.html\" rel=\"noopener\">AP CSA ArrayList vs array and FRQ 3</a>. If you would like someone to mark your attempts against the guideline, my <a href=\"courses.html\" rel=\"noopener\">AP CSA courses</a> include exactly that, and you can <a href=\"contact.html#booking\" rel=\"noopener\">book a free call</a> to talk through where you are.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do I need to write import statements or comments on the class question?",
+      "a": "None of the nine scoring points in the 2024 guideline is for imports or comments, so spend your time on the header, variables, constructor and methods. Check the guideline for the year you sit, since details can change."
+    },
+    {
+      "q": "Should instance variables be public or private?",
+      "a": "Private. The 2024 guideline asks for private instance variables, and private is the normal choice anyway because the object should control its own data through its methods."
+    },
+    {
+      "q": "What if I cannot work out the logic of one method?",
+      "a": "Write its complete header and a reasonable attempt anyway. In the 2024 guideline the header and the behaviour were separate points, so a correct header can earn a mark even when the body is unfinished."
+    }
+  ],
+  "sources": [
+    {
+      "title": "AP Computer Science A: assessment (College Board, AP Students)",
+      "url": "https://apstudents.collegeboard.org/courses/ap-computer-science-a/assessment"
+    },
+    {
+      "title": "AP Computer Science A 2024 Free-Response Question 2 scoring guideline (College Board)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap24-apc-computer-science-a-q2.pdf"
+    },
+    {
+      "title": "AP Computer Science A course and exam description (College Board)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-computer-science-a-course-and-exam-description.pdf"
+    }
+  ],
+  "related": [
+    {
+      "title": "Java OOP: classes, inheritance and polymorphism",
+      "href": "blog-java-oop-classes-inheritance-polymorphism.html"
+    },
+    {
+      "title": "AP CSA ArrayList vs array: which to use and FRQ 3",
+      "href": "blog-ap-csa-arraylist-vs-array.html"
+    },
+    {
+      "title": "AP CSP, AP CSA and IB CS tutoring",
+      "href": "courses.html"
+    }
+  ],
+  "cta_eyebrow": "Practising AP CSA free-response?",
+  "cta_heading": "Book a free call and we will mark your class answer together",
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+}

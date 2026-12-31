@@ -28,6 +28,7 @@
 - 2026-12-17: `ccna-packet-tracer-practice` (Packet Tracer for CCNA: What to Practise First) - topic 12; sources: Cisco v1.1 and v2.0 exam topics PDFs, Cisco blog on the refresh, Networking Academy Packet Tracer pages, reached by search then fetch. CLI commands were not run (no Packet Tracer in this environment). One link added in ccna-200-301-exam-guide
 - 2026-12-24: `java-for-loops-arrays-off-by-one` (Java For Loops Over Arrays: Fix Off-by-One Errors) - topic 14; sources: Oracle Java tutorial (for statement) and Java SE 10 ArrayIndexOutOfBoundsException API page, both reached by search then fetch; all code compiled and run on Java 21. One link added in ap-csa-arraylist-vs-array
 - 2026-12-28: `python-functions-parameters-return` (Python Functions: Parameters, Return and Practice) - topic 15; sources: Python tutorial (control flow, functions) and language reference (compound statements), reached by search then fetch; all code run on Python 3.13. One link added in python-loops-and-conditionals-practice
+- 2026-12-31: `ap-csa-class-writing-read-the-spec` (AP CSA Class FRQ: Read the Spec Before You Code) - topic 16; sources: College Board AP CSA assessment page, 2024 FRQ Q2 scoring guideline and course and exam description (reached by search then fetch; the CED fetch only covered its first 100k characters, so only its table of contents was cited); example class compiled and run on Java 21. One link added in java-oop-classes-inheritance-polymorphism
 
 ## Skipped
 - IB CS internal assessment topic: ibo.org subject guide pages could not be fetched on 2026-10-29, so facts could not be verified. Keep in backlog; retry when the IB guide PDF loads.
@@ -48,7 +49,7 @@
 13. (skipped 2026-12-24, no sourced guidance) Study schedule for a student balancing AP computer science with other subjects (sourced claims only)
 14. Java for loops over arrays: the off-by-one errors and how to trace them (run all code; Oracle tutorial)
 15. (published 2026-12-28) Python functions for beginners: parameters and return values, with a practice routine (run all code; docs.python.org)
-16. AP CSA class writing (free-response): how to read the specification before coding (College Board course and exam description)
+16. (published 2026-12-31) AP CSA class writing (free-response): how to read the specification before coding (College Board course and exam description)
 17. IGCSE Computer Science validation and verification: which check to use and why (Cambridge 0478 syllabus)
 18. CCNA subnetting: a worked method and how to check your own answers (label examples; Cisco exam topics)
 19. Career guidance for parents: what a computer science student can build before applying to university (only sourced claims)
